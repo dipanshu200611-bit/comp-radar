@@ -36,7 +36,7 @@
   "category": "finance",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/college-students/case-competitions": {
   "title": "Case competitions for college and MBA students, open now",
@@ -102,19 +102,6 @@
   "first_seen": "2026-10-15",
   "reminded": false,
   "last_seen": "2026-10-19"
- },
- "https://iimskills.com/financial-modeling-world-cup": {
-  "title": "Financial Modeling World Cup- A Complete Overview in {currentyear} - IIM SKILLS",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://iimskills.com/financial-modeling-world-cup/",
-  "page": "https://iimskills.com/financial-modeling-world-cup/",
-  "category": "finance",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-10-18"
  },
  "https://www.hmmt.org/rg/nu": {
   "title": "Deadlines | HMMT",
@@ -439,7 +426,7 @@
   "category": "consulting",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.nhhicc.com": {
   "title": "ICC | NHH International Case Competition",
@@ -478,7 +465,7 @@
   "category": "consulting",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.consultancygrowthnetwork.com/events/annual-summit-2026-pioneer-progress": {
   "title": "Annual Summit 2026: Pioneer progress | The Consultancy Growth Network",
@@ -543,7 +530,7 @@
   "category": "consulting",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.mca.org.uk/press-releases/mca-awards-2026-winners-recognised-for-delivering-impact-innovation-and-resilience": {
   "title": "MCA AWARDS 2026 WINNERS RECOGNISED FOR DELIVERING IMPACT, INNOVATION AND RESILIENCE - MCA",
@@ -636,19 +623,6 @@
   "reminded": false,
   "last_seen": "2026-10-20"
  },
- "https://mufgresearch.com/client-area/pre-registration": {
-  "title": "Capital Markets Strategy  - MUFG Research",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://mufgresearch.com/client-area/pre-registration/",
-  "page": "https://mufgresearch.com/macro/capital-markets-strategy-13-october-2026/",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
  "https://blog.kelley.iu.edu/category/case-competition": {
   "title": "Case Competition \u2013 Kelley School of Business",
   "organizer": "",
@@ -661,19 +635,6 @@
   "first_seen": "2026-10-15",
   "reminded": false,
   "last_seen": "2026-10-19"
- },
- "https://bbuicc.com": {
-  "title": "BBU ICC 2026",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://bbuicc.com/",
-  "page": "https://bbuicc.com/",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-10-17"
  },
  "https://www.scmp.com/presented/business/topics/hkicc-2026-asias-premium-contest/article/3369984/beyond-ai-how-hkicc-2026-develops-judgement-resilience-and-global-leadership": {
   "title": "Beyond AI: How HKICC 2026 Develops Judgement, Resilience and Global Leadership | South China Morning Post",
@@ -765,71 +726,6 @@
   "first_seen": "2026-10-15",
   "reminded": false,
   "last_seen": "2026-12-01"
- },
- "https://brabble.ai/go/unstop-1770365": {
-  "title": "Leagile - The Operations Strategy Case Competition - closes Sat 17 Oct",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://brabble.ai/go/unstop-1770365?placement=detail_page",
-  "page": "https://brabble.ai/s/unstop-1770365",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
- "https://brabble.ai/go/unstop-1769536": {
-  "title": "Optiver & Economicus Case Challenge - closes Sat 17 Oct",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://brabble.ai/go/unstop-1769536?placement=detail_page",
-  "page": "https://brabble.ai/s/unstop-1769536",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
- "https://brabble.ai/go/unstop-1757615": {
-  "title": "Smart Tank 5.0 | National Case Competition - closes Sat 17 Oct",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://brabble.ai/go/unstop-1757615?placement=detail_page",
-  "page": "https://brabble.ai/s/unstop-1757615",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
- "https://brabble.ai/go/unstop-1757602": {
-  "title": "Arthik Khayal 2026 - Anthill Ventures X Yes Securities X Kae Capital - Case Competition - closes Mon 19 Oct",
-  "organizer": "",
-  "mode": "in-person",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://brabble.ai/go/unstop-1757602?placement=detail_page",
-  "page": "https://brabble.ai/s/unstop-1757602",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
- "https://brabble.ai/go/unstop-1767435": {
-  "title": "Kronos 2026: HR Case Competition - closes Mon 19 Oct",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://brabble.ai/go/unstop-1767435?placement=detail_page",
-  "page": "https://brabble.ai/s/unstop-1767435",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-10-17"
  },
  "https://brabble.ai/go/unstop-1769091": {
   "title": "CaseQuest 2026 - A Policy Case Competition - closes Fri 23 Oct",
@@ -1000,19 +896,6 @@
   "reminded": false,
   "last_seen": "2026-10-31"
  },
- "https://allevents.in/singapore/conferences--october": {
-  "title": "Best Conferences in Singapore October 2026 | AllEvents",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://allevents.in/singapore/conferences--october",
-  "page": "https://allevents.in/singapore/conferences--october",
-  "category": "product",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
  "https://wingify.com/events/experience-next-sydney-2026": {
   "title": "Experience next Sydney",
   "organizer": "",
@@ -1089,7 +972,7 @@
   "category": "consulting",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://unstop.com/competitions/1759161/register": {
   "title": "NationBuilding Case Study Competition 2026 - 2026",
@@ -1128,7 +1011,7 @@
   "category": "consulting",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://careers.crowe.com/event/6aa1819b45c7eb527d9a5519/Fall-2026-Crowe-National-Case-Competition": {
   "title": "Crowe National Case Competition | Crowe",
@@ -1155,19 +1038,6 @@
   "first_seen": "2026-10-15",
   "reminded": false,
   "last_seen": "2026-11-01"
- },
- "https://nicholasinstitute.duke.edu/newsletter": {
-  "title": "Case Competition | Energy Week at Duke University",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://nicholasinstitute.duke.edu/newsletter",
-  "page": "https://energyweekatduke.org/case-competition/",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-10-17"
  },
  "https://goizueta.emory.edu/faculty/business-society/programs/john-lewis-case-competition": {
   "title": "Best Business School | Emory University Goizueta Business School",
@@ -1245,7 +1115,7 @@
   "category": "consulting",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://productevents.co/guides/best-product-conferences-north-america-2026": {
   "title": "The Best Product Management Conferences in North America for 2026 \u00b7 Product Events",
@@ -1312,19 +1182,6 @@
   "reminded": false,
   "last_seen": "2026-11-05"
  },
- "https://easychair.org/smart-program/KUCIRC2026/bytalk-2026-10-13.html": {
-  "title": "Program for Tuesday, October 13th: Talk View",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://easychair.org/smart-program/KUCIRC2026/bytalk-2026-10-13.html",
-  "page": "https://easychair.org/smart-program/KUCIRC2026/bytalk-2026-10-13.html",
-  "category": "consulting",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
  "https://competemap.com": {
   "title": "UK & Ireland Student Competitions Database | CompeteMap",
   "organizer": "",
@@ -1350,19 +1207,6 @@
   "first_seen": "2026-10-17",
   "reminded": false,
   "last_seen": "2026-10-23"
- },
- "https://brabble.ai/go/unstop-1770619": {
-  "title": "Fitting Edge: The Case Challenge 2026 \u2014 Reimagining the Future of Indian Spaces - closes Mon 19 Oct",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://brabble.ai/go/unstop-1770619?placement=detail_page",
-  "page": "https://brabble.ai/s/unstop-1770619",
-  "category": "consulting",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
  },
  "https://brabble.ai/go/unstop-1770876": {
   "title": "General Case Study Competition - closes Wed 21 Oct",
@@ -1440,85 +1284,7 @@
   "category": "consulting",
   "first_seen": "2026-10-17",
   "reminded": false,
-  "last_seen": "2026-12-01"
- },
- "https://easychair.org/smart-program/KUCIRC2026/2026-10-13.html": {
-  "title": "Program for Tuesday, October 13th",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://easychair.org/smart-program/KUCIRC2026/2026-10-13.html#session:112011",
-  "page": "https://easychair.org/smart-program/KUCIRC2026/2026-10-13.html#session:112011",
-  "category": "consulting",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
- "https://blog.kelley.iu.edu/2025/01/14/two-dozen-business-schools-competing-in-the-14th-national-diversity-case-competition-presented-by-the-iu-kelley-school-of-business": {
-  "title": "Two dozen business schools competed in the 14th National Diversity Case Competition, presented by the IU Kelley School of Business \u2013 Kelley ",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://blog.kelley.iu.edu/2025/01/14/two-dozen-business-schools-competing-in-the-14th-national-diversity-case-competition-presented-by-the-iu-kelley-school-of-business/",
-  "page": "https://blog.kelley.iu.edu/2025/01/14/two-dozen-business-schools-competing-in-the-14th-national-diversity-case-competition-presented-by-the-iu-kelley-school-of-business/",
-  "category": "consulting",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
- "https://blog.kelley.iu.edu/2024/08/16/kelley-school-and-master-of-science-in-information-systems-partners-with-microsoft-for-ai-in-business-global-case-competition": {
-  "title": "Kelley School and Master of Science in Information Systems present the AI in Business Global Case Competition \u2013 Kelley School of Business",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://blog.kelley.iu.edu/2024/08/16/kelley-school-and-master-of-science-in-information-systems-partners-with-microsoft-for-ai-in-business-global-case-competition/",
-  "page": "https://blog.kelley.iu.edu/2024/08/16/kelley-school-and-master-of-science-in-information-systems-partners-with-microsoft-for-ai-in-business-global-case-competition/",
-  "category": "consulting",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
- "https://blog.kelley.iu.edu/2024/01/11/thirty-business-schools-competing-in-the-2024-national-diversity-case-competition-presented-by-the-iu-kelley-school-of-business": {
-  "title": "Thirty business schools competing in the 2024 National Diversity Case Competition, presented by the IU Kelley School of Business \u2013 Kelley Sc",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://blog.kelley.iu.edu/2024/01/11/thirty-business-schools-competing-in-the-2024-national-diversity-case-competition-presented-by-the-iu-kelley-school-of-business/",
-  "page": "https://blog.kelley.iu.edu/2024/01/11/thirty-business-schools-competing-in-the-2024-national-diversity-case-competition-presented-by-the-iu-kelley-school-of-business/",
-  "category": "consulting",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
- "https://blog.kelley.iu.edu/2023/01/11/national-diversity-case-competition-brings-together-some-of-the-best-and-most-diverse-talent-in-undergraduate-business-education": {
-  "title": "National Diversity Case Competition brings together some of the best and most diverse talent in undergraduate business education \u2013 Kelley Sc",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://blog.kelley.iu.edu/2023/01/11/national-diversity-case-competition-brings-together-some-of-the-best-and-most-diverse-talent-in-undergraduate-business-education/",
-  "page": "https://blog.kelley.iu.edu/2023/01/11/national-diversity-case-competition-brings-together-some-of-the-best-and-most-diverse-talent-in-undergraduate-business-education/",
-  "category": "consulting",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
- "https://blog.kelley.iu.edu/2022/03/29/iu-kelley-school-students-shine-and-continue-to-come-out-victorious-in-case-competitions": {
-  "title": "IU Kelley School students shine and continue to come out victorious in case competitions \u2013 Kelley School of Business",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://blog.kelley.iu.edu/2022/03/29/iu-kelley-school-students-shine-and-continue-to-come-out-victorious-in-case-competitions/",
-  "page": "https://blog.kelley.iu.edu/2022/03/29/iu-kelley-school-students-shine-and-continue-to-come-out-victorious-in-case-competitions/",
-  "category": "consulting",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
+  "last_seen": "2026-12-03"
  },
  "https://monsoonsim.com/insights/1275683/enhancing-management-accounting-education-through-experiential-learning-a-business-simulation-approach-to-activity-based-costing": {
   "title": "MonsoonSIM",
@@ -1544,7 +1310,7 @@
   "category": "consulting",
   "first_seen": "2026-10-17",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://ciber.gsu.edu/ib-case-competition": {
   "title": "IB Case Competition - Georgia State Center for International Business Education & Research",
@@ -1559,32 +1325,6 @@
   "reminded": false,
   "last_seen": "2026-11-01"
  },
- "https://forum.justartscrapbooking.com/register": {
-  "title": "October 2026  Challenge Tracker. | Just Art Community",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://forum.justartscrapbooking.com/register/",
-  "page": "https://forum.justartscrapbooking.com/threads/october-2026-challenge-tracker.143526/",
-  "category": "product",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
- "https://happeningnext.com/event/tech-fuse-des-moines-2026-eid1ef0ksr9xhtr": {
-  "title": "Tech Fuse Des Moines 2026 at Community Choice Credit Union Convention Center, Des Moines on 15th October, 2026",
-  "organizer": "",
-  "mode": "in-person",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://happeningnext.com/event/tech-fuse-des-moines-2026-eid1ef0ksr9xhtr",
-  "page": "https://happeningnext.com/event/tech-fuse-des-moines-2026-eid1ef0ksr9xhtr",
-  "category": "product",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
- },
  "https://www.lottos.com.au/competitions/purch_form.php": {
   "title": "Competitions Australia Online",
   "organizer": "",
@@ -1597,19 +1337,6 @@
   "first_seen": "2026-10-17",
   "reminded": false,
   "last_seen": "2026-11-14"
- },
- "https://events.vex.com/robot-competitions/vex-robotics-competition/RE-V5RC-26-4214.html": {
-  "title": "Kern Robotics High School League '26-'27 - PM : VEX V5 Robotics Competition \"Override\" - HS Only : VEX Events",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://events.vex.com/robot-competitions/vex-robotics-competition/RE-V5RC-26-4214.html",
-  "page": "https://events.vex.com/robot-competitions/vex-robotics-competition/RE-V5RC-26-4214.html",
-  "category": "product",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-10-17"
  },
  "https://tradersunion.com/contests/best-trading-competitions": {
   "title": "Free Trading Competitions | Top Contests To Win Real Prizes",
@@ -1702,19 +1429,6 @@
   "reminded": false,
   "last_seen": "2026-11-08"
  },
- "https://www.tradingview.com/the-leap/amp-futures-september-2026": {
-  "title": "The Leap by AMP Futures \u2014 September, 2026 \u2014 TradingView",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://www.tradingview.com/the-leap/amp-futures-september-2026/",
-  "page": "https://www.tradingview.com/the-leap/amp-futures-september-2026/",
-  "category": "finance",
-  "first_seen": "2026-10-18",
-  "reminded": false,
-  "last_seen": "2026-10-18"
- },
  "https://tradersunion.com/contests/best-stock-trading-contests": {
   "title": "Best Stock Trading Contests In 2026",
   "organizer": "",
@@ -1767,19 +1481,6 @@
   "reminded": false,
   "last_seen": "2026-11-20"
  },
- "https://www.tradewink.com/learn/stock-market-simulator-guide": {
-  "title": "Stock Market Simulator: Practice With Fake Money \u2014 Tradewink",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.tradewink.com/learn/stock-market-simulator-guide",
-  "page": "https://www.tradewink.com/learn/stock-market-simulator-guide",
-  "category": "finance",
-  "first_seen": "2026-10-18",
-  "reminded": false,
-  "last_seen": "2026-10-18"
- },
  "https://rapunzl.com/blog/investing-competitions-high-school-2026-27": {
   "title": "12 Investing Competitions for High Schoolers 2026-27",
   "organizer": "",
@@ -1805,19 +1506,6 @@
   "first_seen": "2026-10-18",
   "reminded": false,
   "last_seen": "2026-10-29"
- },
- "https://www.finanznachrichten.de/nachrichten-2026-08/69426146-mobius-social-s-inaugural-stock-investment-simulation-competition-to-launch-tomorrow-in-singapore-011.htm": {
-  "title": "Mobius Social's Inaugural Stock Investment Simulation Competition to Launch Tomorrow in Singapore",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://www.finanznachrichten.de/nachrichten-2026-08/69426146-mobius-social-s-inaugural-stock-investment-simulation-competition-to-launch-tomorrow-in-singapore-011.htm",
-  "page": "https://www.finanznachrichten.de/nachrichten-2026-08/69426146-mobius-social-s-inaugural-stock-investment-simulation-competition-to-launch-tomorrow-in-singapore-011.htm",
-  "category": "finance",
-  "first_seen": "2026-10-18",
-  "reminded": false,
-  "last_seen": "2026-10-18"
  },
  "https://www.pakstockexchange.com": {
   "title": "Learn Stock Trading in Pakistan \u2013 Virtual Rs. 1,000,000 Practice Account",
@@ -2636,7 +2324,7 @@
   "category": "consulting",
   "first_seen": "2026-10-23",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/go/unstop-1773005": {
   "title": "Brand Reborn- National Level Case Competition - closes Mon 26 Oct",
@@ -2701,19 +2389,6 @@
   "category": "consulting",
   "first_seen": "2026-10-23",
   "reminded": false,
-  "last_seen": "2026-10-23"
- },
- "https://borderless.so/extracurricular-programs/crimson-education/global-case-competition": {
-  "title": "Global Case Competition (HCGCC) | Borderless",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": "2026-12-01",
-  "registration_url": "https://borderless.so/extracurricular-programs/crimson-education/global-case-competition",
-  "page": "https://borderless.so/extracurricular-programs/crimson-education/global-case-competition",
-  "category": "consulting",
-  "first_seen": "2026-10-23",
-  "reminded": true,
   "last_seen": "2026-10-23"
  },
  "https://www.crowe.com/careers/students/case-competition": {
@@ -2974,7 +2649,7 @@
   "category": "consulting",
   "first_seen": "2026-10-25",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.leadersinconsulting.com/summit-2026-london-waitinglist": {
   "title": "LEADERS IN CONSULTING Summit London 2026",
@@ -6002,7 +5677,7 @@
   "page": "https://highschoolcasecomp.org/about.html",
   "category": "consulting",
   "first_seen": "2026-11-06",
-  "reminded": false,
+  "reminded": true,
   "last_seen": "2026-12-01"
  },
  "https://www.unl.edu/apply": {
@@ -6510,7 +6185,7 @@
   "category": "consulting",
   "first_seen": "2026-11-10",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/go/unstop-1792089": {
   "title": "Avartan D-Street - Finance Case Challenge - closes Tue 17 Nov",
@@ -6549,7 +6224,7 @@
   "category": "consulting",
   "first_seen": "2026-11-10",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://register.ignite.microsoft.com/flow/microsoft/ignite27/welcome/page/welcome": {
   "title": "November 2026 announcements - Partner Center announcements | Microsoft Learn",
@@ -6900,7 +6575,7 @@
   "category": "consulting",
   "first_seen": "2026-11-14",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://signup.casecompetition.com/signup": {
   "title": "Login - CBS Case Competition",
@@ -6913,7 +6588,7 @@
   "category": "consulting",
   "first_seen": "2026-11-14",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://schulichsec.ca/events/uec-2026": {
   "title": "UEC 2026: Undergraduate Entrepreneurship Conference, 8 and 14 November \u00c2\u00b7 SEC \u00c3\u0097 RCIBA",
@@ -6952,7 +6627,7 @@
   "category": "consulting",
   "first_seen": "2026-11-14",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.isenberg.umass.edu/calendar/eleventh-annual-isenberg-ethics-competition": {
   "title": "Eleventh Annual Isenberg Ethics Competition : Isenberg School of Management : UMass Amherst",
@@ -7004,7 +6679,7 @@
   "category": "consulting",
   "first_seen": "2026-11-14",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://forefrontevents.co/event/workplace-strategy-summit-nsw-2026": {
   "title": "Workplace Strategy Summit NSW 2026 - Forefront",
@@ -7524,7 +7199,7 @@
   "category": "consulting",
   "first_seen": "2026-11-17",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/go/unstop-1784601": {
   "title": "Kotler Sutra: The Marketing Case Competition - closes Fri 4 Dec",
@@ -7537,7 +7212,7 @@
   "category": "consulting",
   "first_seen": "2026-11-17",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://managementconsulted.com/event/building-for-the-next-chapter-undergraduate-case-competition-world-cup-finals": {
   "title": "The Squarespace Challenge \u2013 Undergraduate Case Competition World Cup Finals | Management Consulted",
@@ -7666,7 +7341,7 @@
   "page": "https://www.hackathonradar.com/database/hackathon/the-algo-trading-innovation-challenge-2026",
   "category": "finance",
   "first_seen": "2026-11-18",
-  "reminded": false,
+  "reminded": true,
   "last_seen": "2026-11-28"
  },
  "https://dorahacks.io/hackathon/qday": {
@@ -7758,7 +7433,7 @@
   "category": "consulting",
   "first_seen": "2026-11-18",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://aon.mediaroom.com": {
   "title": "News Releases | Aon",
@@ -7888,7 +7563,7 @@
   "category": "consulting",
   "first_seen": "2026-11-19",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.futuretravelexperience.com/fteasia/register": {
   "title": "APEX FTE EXPO | The World\u2019s Largest Passenger Experience & Innovation Expo",
@@ -7979,7 +7654,7 @@
   "category": "consulting",
   "first_seen": "2026-11-19",
   "reminded": false,
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/go/unstop-1816901": {
   "title": "CarbonQuest : The Decarbonization Challenge - closes Thu 24 Dec",
@@ -7992,7 +7667,7 @@
   "category": "consulting",
   "first_seen": "2026-11-19",
   "reminded": false,
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/go/unstop-1796767": {
   "title": "CaseX: The Case Study Competition - closes Sun 27 Dec",
@@ -8486,7 +8161,7 @@
   "category": "consulting",
   "first_seen": "2026-11-23",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.insiderone.in/go/event/c4259382-c35f-4b99-b827-ee19bce03b15": {
   "title": "Competitions in India: 362 open now (November 2026) \u00b7 insiderOne",
@@ -8512,7 +8187,7 @@
   "category": "consulting",
   "first_seen": "2026-11-23",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/go/unstop-1820197": {
   "title": "General Case Study Competition - closes Wed 25 Nov",
@@ -8577,7 +8252,7 @@
   "category": "consulting",
   "first_seen": "2026-11-23",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/go/unstop-1806004": {
   "title": "ProdSprint 2027 - Product-Case Competition - closes Wed 2 Dec",
@@ -8785,7 +8460,7 @@
   "category": "consulting",
   "first_seen": "2026-11-27",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.insiderone.in/go/event/d00028d0-75d5-4b4e-ada0-9206b2f7749c": {
   "title": "Competitions in Noida: 4 open now (November 2026) \u00b7 insiderOne",
@@ -8967,7 +8642,7 @@
   "category": "consulting",
   "first_seen": "2026-11-27",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.europesays.com/unitedstates/tag/business-case-competition-2026": {
   "title": "Business Case Competition 2026 - United States | EUROPESAYS.COM",
@@ -9383,7 +9058,7 @@
   "category": "consulting",
   "first_seen": "2026-11-30",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/go/unstop-1834989": {
   "title": "Public Policy Case Competition - closes Sat 5 Dec",
@@ -9396,7 +9071,7 @@
   "category": "consulting",
   "first_seen": "2026-11-30",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.vivatuition.com/cima/guides/cima-case-study-success-stories": {
   "title": "CIMA Case Study Success Stories: 4 Real Pass Journeys | VIVA Tuition",
@@ -9526,7 +9201,7 @@
   "category": "consulting",
   "first_seen": "2026-12-01",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://latinlawyer.com/account/register": {
   "title": "Events - Latin Lawyer",
@@ -9552,7 +9227,7 @@
   "category": "consulting",
   "first_seen": "2026-12-01",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://eg.linkedin.com/jobs/view/p-g-peakathon-2026-the-ultimate-student-business-challenge-reach-your-peak-at-procter-gamble-4493039089": {
   "title": "\u200fP&G PEAKathon 2026: The Ultimate Student Business Challenge . Reach Your PEAK.\u200f \u0641\u064a \u200fProcter & Gamble\u200f \u2014 \u200f\u0627\u0644\u0642\u0627\u0647\u0631\u0629 \u0627\u0644\u0642\u0627\u0647\u0631\u0629 \u0645\u0635\u0631\u200f | \u0648\u0638\u0627\u0626\u0641 Linke",
@@ -9578,7 +9253,7 @@
   "category": "consulting",
   "first_seen": "2026-12-01",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://simulator.firstresortconsulting.in/challenge": {
   "title": "Global Accounting Challenge 2026 | First Resort Consulting",
@@ -9643,7 +9318,7 @@
   "category": "consulting",
   "first_seen": "2026-12-01",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/go/unstop-1835891": {
   "title": "ThinkTank 2026:Tulane University Case Study Competition - closes Thu 10 Dec",
@@ -9656,10 +9331,10 @@
   "category": "consulting",
   "first_seen": "2026-12-01",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://brabble.ai/go/unstop-1827893": {
-  "title": "Root Cause: Technology Case Study - closes Sun 13 Dec",
+  "title": "Root Cause: Technology Case Study - closes Sat 12 Dec",
   "organizer": "",
   "mode": "online",
   "eligibility": "students",
@@ -9669,7 +9344,7 @@
   "category": "consulting",
   "first_seen": "2026-12-01",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://www.casact.org/article/peak-re-sponsored-cas-areca-case-competition-announced-university-students-asia-0": {
   "title": "Peak Re Sponsored CAS ARECA Case Competition Announced for University Students in Asia | Casualty Actuarial Society",
@@ -9695,7 +9370,7 @@
   "category": "consulting",
   "first_seen": "2026-12-01",
   "reminded": true,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://imasccapac.secure-platform.com/a": {
   "title": "2027 IMA AsiaPac Student Case Competition | KwaHub",
@@ -9708,7 +9383,7 @@
   "category": "consulting",
   "first_seen": "2026-12-01",
   "reminded": false,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://docs.google.com/forms/d/e/1FAIpQLSd_vXnZ83MoDTvNl4Bq1fm7pgwAMNpboxSBOwGThhl0pA4JsQ/viewform": {
   "title": "LSP Case Competition 2026 | Hackathon / Competition | KwaHub",
@@ -9721,20 +9396,7 @@
   "category": "consulting",
   "first_seen": "2026-12-01",
   "reminded": false,
-  "last_seen": "2026-12-01"
- },
- "https://pro.innovator.org/applications": {
-  "title": "Apply \u2014 MedTech Innovator",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": "2026-12-01",
-  "registration_url": "https://pro.innovator.org/applications#accelerator-programs",
-  "page": "https://medtechinnovator.org/apply/",
-  "category": "product",
-  "first_seen": "2026-12-01",
-  "reminded": true,
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  "https://deckthepixels.devpost.com": {
   "title": "Deck the Pixels Challenge 2026: $25,000 Google Design Prizes",
@@ -9826,5 +9488,226 @@
   "first_seen": "2026-12-01",
   "reminded": false,
   "last_seen": "2026-12-01"
+ },
+ "https://matchtocollege.com/mba-articles/cat-2026-mba-college-application-deadlines-closing-december": {
+  "title": "MBA Application Deadlines After CAT 2026 (Dec 2026)",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-02-12",
+  "registration_url": "https://matchtocollege.com/mba-articles/cat-2026-mba-college-application-deadlines-closing-december",
+  "page": "https://matchtocollege.com/mba-articles/cat-2026-mba-college-application-deadlines-closing-december",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://www.allconferencealert.com/europe/law/december": {
+  "title": "Law Conferences in Europe 2026 & 2027 | ACA",
+  "organizer": "",
+  "mode": "in-person",
+  "eligibility": "",
+  "deadline": "2027-01-11",
+  "registration_url": "https://www.allconferencealert.com/europe/law/december",
+  "page": "https://www.allconferencealert.com/europe/law/december",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://www.globalsouthopportunities.com": {
+  "title": "2026 Pan-Africa Policy Challenge: Win Up to $1,000 in Cash Prizes \u2013 Applications Open to African University Students - Global South Opportun",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2026-12-18",
+  "registration_url": "https://www.globalsouthopportunities.com/?s=FULLY+FUNDED#google_vignette",
+  "page": "https://www.globalsouthopportunities.com/2026/12/02/africa-167/",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://www.qmul.ac.uk/business-school/news/2026-news/queen-mary-students-secure-fourth-place-in-global-case-competition.html": {
+  "title": "2026 News - Queen Mary students secure fourth place in global case competition - Queen Mary Business School",
+  "organizer": "",
+  "mode": "unknown",
+  "eligibility": "students",
+  "deadline": null,
+  "registration_url": "https://www.qmul.ac.uk/business-school/news/2026-news/queen-mary-students-secure-fourth-place-in-global-case-competition.html",
+  "page": "https://www.qmul.ac.uk/business-school/news/2026-news/queen-mary-students-secure-fourth-place-in-global-case-competition.html",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://www.allconferencealert.com/europe/business-and-management/december": {
+  "title": "Business and Management Conferences in Europe 2026 & 2027 | ACA",
+  "organizer": "",
+  "mode": "in-person",
+  "eligibility": "",
+  "deadline": "2026-12-04",
+  "registration_url": "https://www.allconferencealert.com/europe/business-and-management/december",
+  "page": "https://www.allconferencealert.com/europe/business-and-management/december",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": true,
+  "last_seen": "2026-12-03"
+ },
+ "https://jinshuju.com/f/kccsZO": {
+  "title": "2026.12.13 - YIS Global Stock Pitch Competition - ASEEDER Academic Challenge",
+  "organizer": "",
+  "mode": "hybrid",
+  "eligibility": "students",
+  "deadline": null,
+  "registration_url": "https://jinshuju.com/f/kccsZO",
+  "page": "https://www.seedcomp.asia/yis-eng/",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://armbanks.am/en/2026/12/01/284087": {
+  "title": "CaseKey 2026 comes to a close: Another Generation equipped with practical knowledge and ready for new challenges - ArmBanks.am",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": null,
+  "registration_url": "https://armbanks.am/en/2026/12/01/284087/",
+  "page": "https://armbanks.am/en/2026/12/01/284087/",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://www.allconferencealert.com/asia/december": {
+  "title": "Upcoming International Conferences in Asia 2026 & 2027 | ACA",
+  "organizer": "",
+  "mode": "hybrid",
+  "eligibility": "students",
+  "deadline": "2026-12-03",
+  "registration_url": "https://www.allconferencealert.com/asia/december",
+  "page": "https://www.allconferencealert.com/asia/december",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": true,
+  "last_seen": "2026-12-03"
+ },
+ "https://brabble.ai/go/unstop-1832975": {
+  "title": "Analyse & Allocate - M&A competition - closes Sat 5 Dec",
+  "organizer": "",
+  "mode": "unknown",
+  "eligibility": "students",
+  "deadline": null,
+  "registration_url": "https://brabble.ai/go/unstop-1832975?placement=detail_page",
+  "page": "https://brabble.ai/s/unstop-1832975",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://brabble.ai/go/unstop-1833099": {
+  "title": "PROJECT ROZGAR - Public Policy Case Competition - closes Sat 5 Dec",
+  "organizer": "",
+  "mode": "unknown",
+  "eligibility": "students",
+  "deadline": null,
+  "registration_url": "https://brabble.ai/go/unstop-1833099?placement=detail_page",
+  "page": "https://brabble.ai/s/unstop-1833099",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://brabble.ai/go/unstop-1840492": {
+  "title": "ONGC Energy Transition Challenge | Sanrakshan 2026, IIM Lucknow - closes Sat 5 Dec",
+  "organizer": "",
+  "mode": "unknown",
+  "eligibility": "",
+  "deadline": null,
+  "registration_url": "https://brabble.ai/go/unstop-1840492?placement=detail_page",
+  "page": "https://brabble.ai/s/unstop-1840492",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://brabble.ai/go/unstop-1832559": {
+  "title": "Unshelved 1.0 - closes Sun 6 Dec",
+  "organizer": "",
+  "mode": "unknown",
+  "eligibility": "",
+  "deadline": null,
+  "registration_url": "https://brabble.ai/go/unstop-1832559?placement=detail_page",
+  "page": "https://brabble.ai/s/unstop-1832559",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://brabble.ai/go/unstop-1833046": {
+  "title": "LaunchPad - closes Sun 6 Dec",
+  "organizer": "",
+  "mode": "unknown",
+  "eligibility": "students",
+  "deadline": null,
+  "registration_url": "https://brabble.ai/go/unstop-1833046?placement=detail_page",
+  "page": "https://brabble.ai/s/unstop-1833046",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://quantchallenges.com/challenges/rotman-international-trading-competition-2027-qc-2731": {
+  "title": "Rotman Trading Competition (RITC 2027) | Quant Challenges",
+  "organizer": "",
+  "mode": "in-person",
+  "eligibility": "students",
+  "deadline": "2027-04-04",
+  "registration_url": "https://quantchallenges.com/challenges/rotman-international-trading-competition-2027-qc-2731",
+  "page": "https://quantchallenges.com/challenges/rotman-international-trading-competition-2027-qc-2731",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://quantchallenges.com/challenges/traders-mit-19th-annual-trading-competition-spring-2027-qc-2953": {
+  "title": "Traders@MIT Trading Competition 2027 | Quant Challenges",
+  "organizer": "",
+  "mode": "in-person",
+  "eligibility": "students",
+  "deadline": "2027-04-10",
+  "registration_url": "https://quantchallenges.com/challenges/traders-mit-19th-annual-trading-competition-spring-2027-qc-2953",
+  "page": "https://quantchallenges.com/challenges/traders-mit-19th-annual-trading-competition-spring-2027-qc-2953",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://quantchallenges.com/challenges/bgc-finance-strategy-competition-qc-2915": {
+  "title": "BGC Finance Strategy Competition | Quant Challenges",
+  "organizer": "",
+  "mode": "unknown",
+  "eligibility": "students",
+  "deadline": "2026-12-13",
+  "registration_url": "https://quantchallenges.com/challenges/bgc-finance-strategy-competition-qc-2915",
+  "page": "https://quantchallenges.com/challenges/bgc-finance-strategy-competition-qc-2915",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
+ },
+ "https://quantchallenges.com/challenges/uc-irvine-stock-market-competition-qc-2876": {
+  "title": "UC Irvine Stock Market Competition | Quant Challenges",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": null,
+  "registration_url": "https://quantchallenges.com/challenges/uc-irvine-stock-market-competition-qc-2876",
+  "page": "https://quantchallenges.com/challenges/uc-irvine-stock-market-competition-qc-2876",
+  "category": "consulting",
+  "first_seen": "2026-12-03",
+  "reminded": false,
+  "last_seen": "2026-12-03"
  }
 }
