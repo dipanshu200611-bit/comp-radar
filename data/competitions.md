@@ -1,21 +1,26 @@
-# Competitions (updated 2026-12-06)
+# Competitions (updated 2026-12-07)
 
-- **What Is a Business Case Competition? | HSACC** | consulting | online | students | deadline: 2026-12-06 | https://highschoolcasecomp.org/about.html
-- **Quant Challenges for Trading, Finance & Research** | finance | hybrid | students | deadline: 2026-12-06 | https://quantchallenges.com/
 - **Global Equity Valuation Competition - Valuation Master Class** | finance | online | students | deadline: 2026-12-07 | https://valuationmasterclass.com/gevc/#register
 - **Deck the Pixels Challenge 2026: $25,000 Google Design Prizes** | product | online | students | deadline: 2026-12-07 | https://deckthepixels.devpost.com/
+- **Upcoming Conferences in Dubai 2026 & 2027: Call for Papers | ACA** | consulting | hybrid | students | deadline: 2026-12-07 | https://www.allconferencealert.com/dubai/december
+- **Global Equity Valuation Competition (Season 3)** | finance | hybrid | students | deadline: 2026-12-08 | https://unstop.com/competitions/global-equity-valuation-competition-season-3-astotz-investment-research-1777765
 - **Global Equity Valuation Competition - Season 3 — CaseLeague** | finance | online | students | deadline: 2026-12-09 | https://www.caseleague.org/competitions/15-global-equity-valuation-competition-season-3
 - **LSP Case Competition 2026 | Hackathon / Competition | KwaHub** | consulting | unknown | students | deadline: 2026-12-09 | https://docs.google.com/forms/d/e/1FAIpQLSd_vXnZ83MoDTvNl4Bq1fm7pgwAMNpboxSBOwGThhl0pA4JsQ/viewform
+- **Hackathons in December 2026: Dates, Prizes and Deadlines** | finance | hybrid | students | deadline: 2026-12-09 | https://www.devsafar.app/hackathons/december-2026
+- **Apply for the Data management competition (AST3) | European Personnel Selection Office (EPSO)** | consulting | online | n/a | deadline: 2026-12-09 | https://selection.eu-careers.europa.eu/en/apply-data-management-competition-ast3
 - **Deadlines Approaching – Opportunity Desk** | finance | online | students | deadline: 2026-12-10 | https://newsletter.opportunitydesk.org/subscription/3wghIkBD
+- **Quant Challenges for Trading, Finance & Research** | finance | online | students | deadline: 2026-12-11 | https://quantchallenges.com/
 - **Catalyst 2027 Algo Trading (IITM) | Quant Challenges** | finance | online | n/a | deadline: 2026-12-11 | https://quantchallenges.com/challenges/the-leap-sponsored-by-cme-group-november-2026-qc-2981
-- **Upcoming Hackathons (November 2026): 36 Online and In-Person | DevHunt** | finance | hybrid | students | deadline: 2026-12-12 | https://devhunt.org/hackathons
 - **Better Design Award 2026** | product | online | students | deadline: 2026-12-12 | https://archup.net/better-design-award-2026/
 - **Open Call: Better Design Award 2026 Offers RMB 4.1 Million (approx. US$615,188) Prize Pool - FAD Magazine** | product | unknown | n/a | deadline: 2026-12-12 | https://fadmagazine.com/2026/12/01/better-design-award-2026-open-call/
 - **Competition — Design Competitions — AIA Middle East** | consulting | unknown | n/a | deadline: 2026-12-13 | https://www.aiamiddleeast.org/design-competitions/tag/Competition
 - **Housing Fintech Challenge — Dates & Prizes | Hackathon Radar** | finance | hybrid | students | deadline: 2026-12-13 | https://unstop.com/hackathons/hero-housing-fintech-challenge-iit-bombay-1802169
+- **CASEQuest 2026–27: ₹1.5 Lakh Prize Pool** | consulting | hybrid | students | deadline: 2026-12-13 | https://internshala.com/registration/student?utm_source=is_competitions&utm_medium=header
 - **BGC Finance Strategy Competition | Quant Challenges** | consulting | unknown | students | deadline: 2026-12-13 | https://quantchallenges.com/challenges/bgc-finance-strategy-competition-qc-2915
 - **Peak Re Sponsored CAS ARECA Case Competition Announced for University Students in Asia | Casualty Actuarial Society** | consulting | online | students | deadline: 2026-12-15 | https://www.casact.org/article/peak-re-sponsored-cas-areca-case-competition-announced-university-students-asia-0
+- **FY26 Fall Opportunity - SBIR/STTR Application Hub** | finance | hybrid | n/a | deadline: 2026-12-16 | https://identity.ati.org
 - **November 2026: 18 Opportunities for African Entrepreneurs, Innovators and Professionals - Menterprise Africa** | consulting | hybrid | students | deadline: 2026-12-18 | https://menterprise.africa/november-2026-opportunities-for-africans/
+- **Catalyst 2027 Algo Trading (IITM) | Quant Challenges** | finance | online | n/a | deadline: 2026-12-18 | https://quantchallenges.com/challenges/catalyst-2027-the-algo-trading-challenge-qc-2988
 - **2026 Pan-Africa Policy Challenge: Win Up to $1,000 in Cash Prizes – Applications Open to African University Students - Global South Opportun** | consulting | online | students | deadline: 2026-12-18 | https://www.globalsouthopportunities.com/?s=FULLY+FUNDED#google_vignette
 - **LLR Partners LLR Private Equity Case Competition Deadline** | finance | online | students | deadline: 2026-12-18 | https://www.meetpaperclip.com/guides/freshman-sophomore-finance-programs/llr-partners-llr-private-equity-case-competition
 - **GIFT FutureLab Grand Challenge 2026â27 | IIT Gandhinagar & GIFT City** | finance | hybrid | students | deadline: 2026-12-22 | https://iieciitgn.com/gfc/#apply
@@ -24,7 +29,8 @@
 - **Food AgTech Innovation Challenge 2026: Key $150K Guide** | finance | hybrid | students | deadline: 2026-12-31 | https://lnkd.in/dJgHrYjS
 - **Quantpedia Awards 2027 (Competition, deadline December 31, 2026) · Opportunity Universe** | finance | online | students | deadline: 2026-12-31 | https://quantpedia.com/quantpedia-awards-2027/
 - **NationBuilding Case Study Competition 2026 - 2026** | consulting | hybrid | students | deadline: 2027-01-03 | https://unstop.com/competitions/1759161/register
-- **Global Equity Investing Competition Season 5 - closes Mon 4 Jan 2027** | finance | online | students | deadline: 2027-01-04 | https://brabble.ai/go/unstop-1828018?placement=detail_page
+- **Global Equity Investing Competition Season 5 - closes Mon 4 Jan 2027** | finance | online | n/a | deadline: 2027-01-04 | https://brabble.ai/go/unstop-1828018?placement=detail_page
+- **Christmas Competitions Australia 2026: 16 open giveaways** | finance | hybrid | students | deadline: 2027-01-04 | https://giveowl.com/c/au/christmas-competitions/
 - **Synergy '26: Orion Case Study Competition - closes Tue 5 Jan 2027** | consulting | online | students | deadline: 2027-01-05 | https://brabble.ai/go/unstop-1779001?placement=detail_page
 - **Quant Challenges for Trading, Finance & Research** | finance | online | students | deadline: 2027-01-06 | https://quantchallenges.com/challenges/susquehanna-predictions-cup-2026-midterm-elections-competition-qc-2950
 - **Shenzhen FinTech Competition 2026: RMB 250,000 Pool** | finance | hybrid | students | deadline: 2027-01-06 | https://fintechathon.g-ican.com/#/en
@@ -32,36 +38,39 @@
 - **Startup Application Deadlines in November 2026 | FounderCal.org** | finance | hybrid | n/a | deadline: 2027-01-11 | https://www.ycombinator.com/apply
 - **Law Conferences in Europe 2026 & 2027 | ACA** | consulting | in-person | n/a | deadline: 2027-01-11 | https://www.allconferencealert.com/europe/law/december
 - **Banking & Finance Conferences 2026 & 2027: Call for Papers | ACA** | finance | hybrid | students | deadline: 2027-01-14 | https://www.allconferencealert.com/banking-and-finance
-- **CASEino 2026–27 by Grant Thornton Bharat** | consulting | hybrid | students | deadline: 2027-01-14 | https://internshala.com/registration/student?utm_source=is_competitions&utm_medium=header
 - **Fintech Hackathons (December 2026): 11 Upcoming | DevHunt** | finance | hybrid | students | deadline: 2027-01-15 | https://devhunt.org/hackathons/fintech
 - **AlgoConnect Quantathon 2026 | Quant Challenges** | finance | hybrid | students | deadline: 2027-01-16 | https://quantchallenges.com/challenges/algoconnect-quantathon-2026-qc-2960
 - **UNIVION Chronos De Novo Quant Track | Quant Challenges** | finance | hybrid | students | deadline: 2027-01-18 | https://quantchallenges.com/challenges/univion-chronos-de-novo-quant-finance-track-qc-2989
-- **Catalyst 2027 Algo Trading (IITM) | Quant Challenges** | finance | online | n/a | deadline: 2027-01-18 | https://quantchallenges.com/challenges/catalyst-2027-the-algo-trading-challenge-qc-2988
-- **Tauras Crypto Trading Hackathon | Quant Challenges** | finance | online | n/a | deadline: 2027-01-18 | https://quantchallenges.com/challenges/tauras-by-revat-crypto-trading-hackathon-qc-3001
 - **Strategic Management Conferences in Europe 2026 & 2027 | ACA** | consulting | in-person | n/a | deadline: 2027-01-22 | https://www.allconferencealert.com/europe/strategic-management/december
+- **Tauras Crypto Trading Hackathon | Quant Challenges** | finance | online | n/a | deadline: 2027-01-24 | https://quantchallenges.com/challenges/tauras-by-revat-crypto-trading-hackathon-qc-3001
 - **Free Stock Market Games: Six Contests Compared 2026** | finance | hybrid | students | deadline: 2027-01-25 | https://cryptoticker.io/en/free-stock-market-games/
 - **Free Competitions for High School Students 2026–27 | IFA** | finance | hybrid | students | deadline: 2027-01-25 | https://www.internationalfinanceacademy.com/blog/free-competitions-for-high-school-students-2026-27
 - **KPMG Ace the Case | KPMG Canada** | consulting | hybrid | students | deadline: 2027-01-30 | https://careers.kpmg.ca/event-39339/talentcommunity/form?lang=en-US
+- **World Investment Competition 2026 | StudentCompetitions.com** | finance | online | students | deadline: 2027-01-30 | https://studentcompetitions.com/competitions/world-investment-competition-2026
 - **KPMG Ace the Case | KPMG Canada** | consulting | hybrid | students | deadline: 2027-01-30 | https://careers.kpmg.ca/event-39347/talentcommunity/form?lang=en-US
 - **Stevens High Frequency Trading Competition 2027 | Quant Challenges** | finance | online | students | deadline: 2027-01-31 | https://quantchallenges.com/challenges/2027-stevens-high-frequency-trading-competition-qc-2951
 - **TMGM 13th Trading Competition 2026 | Online Forex Contest** | finance | online | n/a | deadline: 2027-01-31 | https://competition.tmgm.com/en
-- **World Investment Competition 2026 | StudentCompetitions.com** | finance | online | students | deadline: 2027-01-31 | https://studentcompetitions.com/competitions/world-investment-competition-2026
+- **Duke FinTech Trading Competition | Quant Challenges** | finance | online | students | deadline: 2027-01-31 | https://quantchallenges.com/challenges/the-predictions-cup-qc-2996
 - **Architecture Portfolio Challenge 2026: Architerrax Call** | finance | online | students | deadline: 2027-02-01 | https://competitions.archi/competition/architecture-portfolio-challenge-2026/
 - **Moot Court Competition** | consulting | online | students | deadline: 2027-02-01 | https://surveys.wipo.int/s3/2027-WIPO-IP-Moot-Court-Competition-Application-Form
 - **Graphis International Awards & Publications** | product | online | n/a | deadline: 2027-02-02 | https://www.graphis.com/account/login
 - **Consulting Application Deadlines 2026 - Management Consulted** | consulting | online | students | deadline: 2027-02-02 | https://www.bain.com/careers/work-with-us/internships-programs/skillbridge/
 - **Spencer Foundation Grants 2026: Research Grants, Deadlines** | finance | hybrid | students | deadline: 2027-02-04 | https://grantsights.com/blog/spencer-foundation-grants#who-can-apply-the-institution-is-the-grantee
 - **Online Hackathons (December 2026): 16 Upcoming | DevHunt** | finance | hybrid | students | deadline: 2027-02-07 | https://devhunt.org/hackathons/online
+- **Upcoming Hackathons (December 2026): 104 Online and In-Person | DevHunt** | finance | hybrid | students | deadline: 2027-02-10 | https://devhunt.org/hackathons
 - **Research Challenge – Competitions for young investment professionals** | finance | hybrid | students | deadline: 2027-02-11 | https://contests.cfapoland.org/en/research-challenge#registration
 - **MBA Application Deadlines After CAT 2026 (Dec 2026)** | consulting | online | students | deadline: 2027-02-12 | https://matchtocollege.com/mba-articles/cat-2026-mba-college-application-deadlines-closing-december
 - **Deadlines | HMMT** | finance | online | n/a | deadline: 2027-02-13 | https://www.hmmt.org/rg/nu
 - **9 Photography Contests Still Open in October 2026: Verified Deadlines and Entry Rules - Camera Times** | finance | online | students | deadline: 2027-02-14 | https://cameratimes.org/october-2026-photography-contests-open-calls/
 - **Upcoming Hackathons in India 2026-27: 29 Dates and Prizes** | product | hybrid | students | deadline: 2027-02-14 | https://qnh.quantumard.com/
 - **Stevens HFT Competition 2027 | Quant Challenges** | finance | online | students | deadline: 2027-02-15 | https://quantchallenges.com/challenges/league-of-algo-challenge-qc-2832
+- **Jane Street Protocol Emulator ASIC Contest | Quant Challenges** | finance | online | students | deadline: 2027-02-15 | https://quantchallenges.com/challenges/jane-street-protocol-emulator-asic-competition-qc-2977
 - **PRMIA Risk Management Challenge 2027 - closes Tue 16 Feb 2027** | consulting | online | students | deadline: 2027-02-16 | https://internshala.com/competitions/prm-ia-risk-management-challenge-2027/
 - **CIMA Strategic Case Study (SCS): Exam Guide & Resources — MSL Business School** | consulting | online | n/a | deadline: 2027-02-19 | https://www.mslbusinessschool.com/cima-strategic-case-study
+- **Global Market Making Games 2026 | Quant Challenges** | finance | online | students | deadline: 2027-02-20 | https://quantchallenges.com/challenges/global-market-making-games-2026-qc-2943
 - **10 Business Programs and Competitions for International Students | Borderless** | consulting | hybrid | students | deadline: 2027-02-21 | https://borderless.so/blog/business-programs-and-competitions-for-international-students
-- **Quantpedia Awards 2027 ($25K Pool) | Quant Challenges** | finance | online | students | deadline: 2027-02-26 | https://quantchallenges.com/challenges/quantpedia-awards-2027-qc-2959
+- **South Africa Competitions & Giveaways – Dec 2026 | GiveOwl** | finance | online | n/a | deadline: 2027-02-25 | https://giveowl.com/c/za/
+- **Quantpedia Awards 2027 ($25K Pool) | Quant Challenges** | finance | online | n/a | deadline: 2027-02-26 | https://quantchallenges.com/challenges/quantpedia-awards-2027-qc-2959
 - **Quantathon '26 (IIT Madras × MSE) | Quant Challenges** | finance | online | students | deadline: 2027-02-26 | https://quantchallenges.com/challenges/quantathon-26-iit-madras-mse-qc-3002
 - **Business Scholarships - Scholarships.com** | consulting | unknown | students | deadline: 2027-02-28 | https://www.scholarships.com/scholarships/media-fellows-scholarship
 - **OpportunitiesForAfricans.com | Opportunities For Africans** | consulting | in-person | students | deadline: 2027-02-28 | https://www.opportunitiesforafricans.com/#penci-login-popup
@@ -71,6 +80,8 @@
 - **2027 IMA AsiaPac Student Case Competition | KwaHub** | consulting | online | students | deadline: 2027-03-12 | https://imasccapac.secure-platform.com/a
 - **HBS New Venture Competition 2027: Key $55K Guide** | finance | hybrid | students | deadline: 2027-03-18 | https://docs.google.com/forms/d/e/1FAIpQLSfvktqgJWJMS1iAh2aUvZPuVOwWXOjzlsG7gtZTIWgfyRmbqQ/viewform
 - **12 Design Competitions for Students (2026) | TinyFish Blog** | product | in-person | students | deadline: 2027-03-19 | https://agent.tinyfish.ai/sign-up
+- **Business Case Competition — IPFEST 2027** | consulting | unknown | n/a | deadline: 2027-03-20 | https://ipfest2027.com/competitions/business-case
+- **Student competitions worth entering in December 2026 | StudentCompetitions.com** | finance | hybrid | students | deadline: 2027-03-23 | https://studentcompetitions.com/magazine/how-to-create-an-internship-program
 - **Calendar - Conrad Challenge** | finance | online | students | deadline: 2027-03-25 | https://conrad.spacecenter.org/about/calendar/
 - **African NGO Funding Opportunities – October & November 2026 – African NGOs** | finance | online | students | deadline: 2027-03-31 | https://www.ifa.de/en/funding/zivik
 - **African NGO Funding Opportunities – November & December 2026 – African NGOs** | consulting | online | students | deadline: 2027-03-31 | https://www.mfat.govt.nz/en/countries-and-regions/africa/south-africa/new-zealand-high-commission-to-south-africa/new-zealand-high-commission-fund
@@ -95,7 +106,6 @@
 - **Call for Applications| Opportunities For Africans** | consulting | online | students | deadline: 2027-11-15 | https://www.opportunitiesforafricans.com/category/call-for-applications/
 - **Open quant challenges (2026–2027) | Quant Challenges** | finance | hybrid | students | deadline: 2028-01-01 | https://quantchallenges.com/challenges/yale-undergraduate-trading-competition-2027-yutc-qc-2955
 - **GJO Global PMI Economics Challenge | Quant Challenges** | finance | online | n/a | deadline: 2028-01-01 | https://quantchallenges.com/challenges/global-economics-purchasing-managers-indices-challenge-qc-2965
-- **Top Quant Arena 2026–2027 (AthenAI) | Quant Challenges** | finance | online | students | deadline: 2028-01-15 | https://quantchallenges.com/challenges/the-predictions-cup-qc-2996
 - **AI Drives Surge in WorldQuant Quant Competition Registrations** | finance | hybrid | students | deadline: n/a | https://www.globalbankingandfinance.com/ai-use-lifts-participation-worldquant-contest/
 - **Upcoming case competitions in October 2026** | finance | hybrid | students | deadline: n/a | https://brabble.ai/upcoming/case-competitions/october-2026
 - **Case Competitions 2026: Open Now, Deadlines & Prizes** | finance | hybrid | students | deadline: n/a | https://brabble.ai/case-competitions
@@ -213,11 +223,6 @@
 - **Google APM Internship 2027: London Still Open, Pay, Dates** | product | online | students | deadline: n/a | https://apmlist.org/resources/google-apm-associate-product-manager-internship
 - **Free Stock Market Games, Compared (2026)** | finance | online | n/a | deadline: n/a | https://playfsl.com/free-stock-market-games
 - **CASESCEND’26 - The Ultimate Case Competition - closes Tue 27 Oct** | consulting | in-person | students | deadline: n/a | https://brabble.ai/go/unstop-1772545?placement=detail_page
-- **Space Shuttle - Wikipedia** | finance | online | students | deadline: n/a | https://en.wikipedia.org/wiki/Space_Shuttle
-- **Achetez vos jeux vidéo moins cher sur PC et consoles - Instant Gaming** | consulting | online | students | deadline: n/a | https://www.instant-gaming.com/fr/
-- **What Is a Business? Understanding Different Types and Company Sizes** | consulting | hybrid | students | deadline: n/a | https://www.investopedia.com/terms/b/business.asp
-- **Reddit - Wikipedia** | consulting | hybrid | students | deadline: n/a | https://en.wikipedia.org/wiki/Press-Register
-- **Reach your customers on Reddit | Reddit for Business** | consulting | online | n/a | deadline: n/a | https://www.business.reddit.com/events
 - **The Global Market Making Games | Students Union UCL** | finance | online | students | deadline: n/a | https://studentsunionucl.org/whats-on/clubs-societies/global-market-making-games
 - **Wharton Investment Competition 2026-2027: Official Deadlines and Resources - WGHS Wharton Global High School Investment Competition** | finance | online | students | deadline: n/a | https://globalyouth.wharton.upenn.edu/competitions/investment-competition/faq/
 - **Wharton Global High School Investment Competition: Is it Worth It? — Young Founders Lab** | finance | hybrid | students | deadline: n/a | https://airtable.com/apprzr1j8zGIMBupG/pagK2B9rPHMMEszoL/form
@@ -351,7 +356,7 @@
 - **WSOT 2026 Is Live: Registration Opens for Bybit's World Series of Trading, With a Prize Pool of Up to 10 Million USDT Across Crypto, Stocks,** | finance | online | n/a | deadline: n/a | https://www.metatrader.com/en/news/chainwire/4652055-wsot-2026-is-live-registration-opens-for-bybit-s-world
 - **TOKEN2049 Singapore 2026 Sells Out, Drawing 25,000 Attendees to the World's Largest Crypto Event** | finance | hybrid | students | deadline: n/a | https://www.australiannews.net/news/279354657/token2049-singapore-2026-sells-out-drawing-25000-attendees-to-the-world-largest-crypto-event
 - **Accenture Management Consulting Case Competition at UIC — Accenture / FCG Consulting / United Women's Network at UIC | Oppura** | consulting | unknown | students | deadline: n/a | https://www.oppura.io/listing/accenture-management-consulting-case-competition-at-uic
-- **EY-Parthenon case studies | EY - US** | consulting | unknown | students | deadline: n/a | https://www.bing.com/aclick?ld=e8FcAkM-vTtpWm3Wme_snOajVUCUxCqwIohSadydBJXgKMTTv_G2Hp896JIK5i2h7GolfnB57ZHak3HPVSHX-owxwIPEkJyUajWEiVNhyZXzGTqeEAhhzno_ywWKbmBNKWbjOYS9CtQcx3OcaftC3V-Qoxddm8vD0ebMks_IBdvd74Sk3maFRWCBcNi7fbxjLuXsg1CA&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2Zkc19hX2NpZCUzZDc2NTY3OTE0NDUlMjZkc19hX2NhaWQlM2QyNDQ3NTQ4OTE3MiUyNmRzX2FfYWdpZCUzZDIwMTcwNTE4MDcwNiUyNmRzX2FfbGlkJTNka3dkLTU2MDc5NjgxODI4NCUyNiUyNmRzX2VfYWRpZCUzZDc2ODk3MzQ4NTE0NjI0JTI2ZHNfZV90YXJnZXRfaWQlM2Rrd2QtNzY4OTgxOTQ2NDcxODglM2Fsb2MtMTkwJTI2JTI2ZHNfZV9uZXR3b3JrJTNkbyUyNmRzX3VybF92JTNkMiUyNmRzX2Rlc3RfdXJsJTNkaHR0cHMlM2ElMmYlMmZ3d3cuZXkuY29tJTJmZW5fdXMlMmZpbnNpZ2h0cyUyZnN0cmF0ZWd5JTJmZXktcGFydGhlbm9uLWNhc2Utc3R1ZGllcyUzZmdjbGlkJTNkNjc1MWI4NTcyMDlkMWE3M2MxMzNkMzUzM2QxZGY0NjAlMjZnY2xzcmMlM2QzcC5kcyUyNmdhZF9zb3VyY2UlM2Q3JTI2Z2FkX2NhbXBhaWduaWQlM2QyNDQ3NTQ4OTE3MiUyNiUyNm1zY2xraWQlM2Q2NzUxYjg1NzIwOWQxYTczYzEzM2QzNTMzZDFkZjQ2MCUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZEVZX1VTX0ZZMjdfRVktUGFydGhlbm9uX0VZUCUyNTIwQnJhbmRfUEZNX1NIX0JyYW5kX0dvb2dsZSUyNnV0bV90ZXJtJTNkU3RyYXRlZ3klMjUyMENhc2UlMjUyMFN0dWRpZXMlMjZ1dG1fY29udGVudCUzZENhc2UlMjUyMFN0dWRpZXM&rlid=6751b857209d1a73c133d3533d1df460
+- **MBA Suite | Radford Online** | consulting | online | students | deadline: n/a | https://www.bing.com/aclick?ld=e8EzDiSkhjklvJlK_TYYqSoTVUCUz8lKGfF_LOqZknPmgnnasPvDyqNio2c1vFkLXZPN0bK6ce5fBzbuTZw-KnwsdoiStTG4dYycS5FU3MkKCovzwPoWzw5deNL9H_nxYghKaGGOXjnucp4zCUSnXnIktVqxu-mJ48ZODCohli3ibbPjR9hpCfzsR89bi1VTeI6No26Jrq1vZnm722Fug-xSW8604&u=aHR0cHMlM2ElMmYlMmZvbmxpbmUucmFkZm9yZC5lZHUlMmZscCUyZm1iYS1zdWl0ZSUyZiUzZmxzaWQlM2RiaW5nJTI2bHNzaWQlM2RyYWRmb3JkX2J1c19hbGxfeF9zcl9nZW4lMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fdGVybSUzZG1iYSUyNTIwcHJvZ3JhbSUyNnV0bV9jb250ZW50JTNkcmFkZm9yZF9idXNfbWJhX05fUGhyYXNlJTI2dXRtX2NhbXBhaWduJTNkcmFkZm9yZF9idXNfYWxsX3hfc3JfZ2VuX2JpbmctTi1JUyUyNmNhbXBpZCUzZDU3MTc5NzA2OSUyNmdyb3VwaWQlM2QxMjI4MTU2MTY4ODcwMjExJTI2dHlwZSUzZGJwJTI2bmV0d29yayUzZG8lMjZkZXZpY2UlM2RjJTI2YWRpZCUzZDc2NzU5OTA1OTEyNjQ3JTI2ZmRpZCUzZCUyNnRnaWQlM2Rrd2QtNzY3NjA2MjEyMzA5OTElM2Fsb2MtNDEyOSUyNmxwaHlzJTNkNjcxMTMlMjZsaW5zdCUzZCUyNm1zY2xraWQlM2Q1ZjgyZTE0MWUxNTMxMGY3ZDQ4NjhhNTc3ZmFjNTFkYg&rlid=5f82e141e15310f7d4868a577fac51db
 - **My Consulting Offer Bootcamp | Consulting Interview Preparation Course** | consulting | online | n/a | deadline: n/a | https://www.myconsultingoffer.org/mckinsey-bain-bcg-application-deadline/
 - **Case Competition Workshop · Luma** | consulting | unknown | students | deadline: n/a | https://luma.com/12p9neab
 - **UK Competition law—daily round-up (20/10/2026) | News | LexisNexis** | consulting | in-person | n/a | deadline: n/a | https://www.lexisnexis.co.uk/legal/news/uk-competition-law-daily-round-up-20-10-2026
@@ -443,7 +448,7 @@
 - **The Students Challenge by Natixis Investment Managers: Applications Open for the 7th Edition** | finance | hybrid | students | deadline: n/a | https://www.tmcnet.com/register.aspx
 - **Natixis Investment Managers: 7th Annual Students Challenge | Apply by November 25 – Bentley CareerEdge** | finance | online | students | deadline: n/a | https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcareeredge.bentley.edu%2Fblog%2F2026%2F11%2F03%2Fnatixis-investment-managers-7th-annual-students-challenge-apply-by-november-25%2F
 - **The Students Challenge by Natixis Investment Managers: Applications Open for the 7th Edition** | finance | hybrid | students | deadline: n/a | https://finance.yahoo.com/markets/stocks/articles/students-challenge-natixis-investment-managers-080000944.html?fr=sycsrp_catchall
-- **Forex Demo Contest in November 2026 (A COMPREHENSIVE LIST) - Forex Penguin** | finance | online | n/a | deadline: n/a | https://www.forexpenguin.com/forex-demo-contest/
+- **Forex Demo Contest in December 2026 (A COMPREHENSIVE LIST) - Forex Penguin** | finance | online | n/a | deadline: n/a | https://www.forexpenguin.com/forex-demo-contest/
 - **Coinbase will launch a global trading...** | finance | hybrid | n/a | deadline: n/a | https://www.chaincatcher.com/en/article/2299945
 - **Brokers With The Biggest Trading Tournaments & Prizes 2026** | finance | online | n/a | deadline: n/a | https://www.investing.co.uk/trading-tournaments
 - **‘Virtual to Real’ DEMO Contest | HFM** | finance | online | n/a | deadline: n/a | https://my.hfm.com/en/int/login?lang=en&next=/en/trader/open-new-demo-trading-account.html
@@ -655,7 +660,7 @@
 - **ConsultX - Consulting & Strategic Operations Based Case Study Competition - closes Sat 28 Nov** | consulting | in-person | n/a | deadline: n/a | https://brabble.ai/go/unstop-1820026?placement=detail_page
 - **InnoveX - Business Consultancy and Innovation Case Study Competition - closes Sun 29 Nov** | consulting | in-person | students | deadline: n/a | https://brabble.ai/go/unstop-1821380?placement=detail_page
 - **IL Igniting Minds season 5: Business Case-Study Competition X IIM Lucknow - closes Wed 2 Dec** | consulting | unknown | students | deadline: n/a | https://brabble.ai/go/unstop-1820849?placement=detail_page
-- **WealthNest National Case Study Challenge 2026 - closes Sun 6 Dec** | consulting | online | students | deadline: n/a | https://brabble.ai/go/unstop-1819278?placement=detail_page
+- **WealthNest National Case Study Challenge 2026 - closes Wed 30 Dec** | consulting | online | students | deadline: n/a | https://brabble.ai/go/unstop-1819278?placement=detail_page
 - **ProdSprint 2027 - Product-Case Competition - closes Wed 2 Dec** | consulting | unknown | n/a | deadline: n/a | https://brabble.ai/go/unstop-1806004?placement=detail_page
 - **Xylem Global Student Innovation Challenge 2026** | product | unknown | students | deadline: n/a | https://xyleminnovationchallenge.bemyapp.com/
 - **Entrepreneur of Influence Challenge Tickets, Wednesday, December 9-Thursday, December 10  •  10 AM-12 PM | Eventbrite** | product | hybrid | n/a | deadline: n/a | https://www.eventbrite.com/e/entrepreneur-of-influence-challenge-tickets-2004484085860
@@ -715,14 +720,14 @@
 - **Events | Thought Leaders 4** | consulting | hybrid | n/a | deadline: n/a | https://website.thoughtleaders4.com/tl4network-signup
 - **IMA Middle East Student Case Competition (Competition) · Opportunity Universe** | consulting | unknown | students | deadline: n/a | https://imamiddleeast.org/en/?post_type=event&p=4004
 - **Latin America’s Top Consulting Firms for 2026 revealed** | consulting | online | n/a | deadline: n/a | https://www.consultancy.lat/join-the-platform
-- **CaseKey 2026 concludes: a new generation equipped with practical knowledge and ready for new challenges (PAN.am)** | consulting | online | students | deadline: n/a | https://www.pan.am/en/628224
+- **CaseKey 2026 concludes: a new generation equipped with practical knowledge and ready for new challenges (PAN.am)** | consulting | hybrid | students | deadline: n/a | https://www.pan.am/en/628224
 - **Events - Latin Lawyer** | consulting | unknown | n/a | deadline: n/a | https://latinlawyer.com/account/register
 - **Case in Point - Sentry School of Business and Economics** | consulting | hybrid | students | deadline: n/a | https://www.uwsp.edu/admissions-aid/how-to-apply/
 - **Competitions for Students from Australia 2026/2027 · Opportunity Universe** | consulting | hybrid | students | deadline: n/a | https://opportunity-universe.com/en/country/au/competition
 - **Global Accounting Challenge 2026 | First Resort Consulting** | consulting | unknown | students | deadline: n/a | https://simulator.firstresortconsulting.in/challenge
 - **News archive - 2026 | Consulting.us** | consulting | hybrid | n/a | deadline: n/a | https://www.consulting.us/join-the-platform
 - **Deltek Project Nation | Deltek** | consulting | unknown | n/a | deadline: n/a | https://www.deltek.com/resources/articles/
-- **Storylytics: The IT Case Competition | IRIS'27 - closes Mon 7 Dec** | consulting | unknown | students | deadline: n/a | https://brabble.ai/go/unstop-1806018?placement=detail_page
+- **Storylytics: The IT Case Competition | IRIS'27 - closes Sat 19 Dec** | consulting | unknown | students | deadline: n/a | https://brabble.ai/go/unstop-1806018?placement=detail_page
 - **ThinkTank 2026:Tulane University Case Study Competition - closes Thu 10 Dec** | consulting | online | students | deadline: n/a | https://brabble.ai/go/unstop-1835891?placement=detail_page
 - **Root Cause: Technology Case Study - closes Sun 13 Dec** | consulting | online | students | deadline: n/a | https://brabble.ai/go/unstop-1827893?placement=detail_page
 - **All India Competitive Exams List 2026–2027: Calendar, Dates & Eligibility** | product | hybrid | students | deadline: n/a | https://competitionprepare.com/blog/exam-preparation/upcoming-all-india-competitive-exams-calendar-2026-2027
@@ -730,7 +735,7 @@
 - **2026 News - Queen Mary students secure fourth place in global case competition - Queen Mary Business School** | consulting | unknown | students | deadline: n/a | https://www.qmul.ac.uk/business-school/news/2026-news/queen-mary-students-secure-fourth-place-in-global-case-competition.html
 - **2026.12.13 - YIS Global Stock Pitch Competition - ASEEDER Academic Challenge** | consulting | hybrid | students | deadline: n/a | https://jinshuju.com/f/kccsZO
 - **CaseKey 2026 comes to a close: Another Generation equipped with practical knowledge and ready for new challenges - ArmBanks.am** | consulting | online | students | deadline: n/a | https://armbanks.am/en/2026/12/01/284087/
-- **Analyse & Allocate - M&A competition - closes Thu 17 Dec** | consulting | unknown | students | deadline: n/a | https://brabble.ai/go/unstop-1832975?placement=detail_page
+- **Analyse & Allocate - M&A competition - closes Tue 8 Dec** | consulting | unknown | students | deadline: n/a | https://brabble.ai/go/unstop-1832975?placement=detail_page
 - **PROJECT ROZGAR - Public Policy Case Competition - closes Sat 5 Dec** | consulting | unknown | students | deadline: n/a | https://brabble.ai/go/unstop-1833099?placement=detail_page
 - **ONGC Energy Transition Challenge | Sanrakshan 2026, IIM Lucknow - closes Sat 5 Dec** | consulting | unknown | n/a | deadline: n/a | https://brabble.ai/go/unstop-1840492?placement=detail_page
 - **Unshelved 1.0 - closes Sun 6 Dec** | consulting | unknown | n/a | deadline: n/a | https://brabble.ai/go/unstop-1832559?placement=detail_page
@@ -760,9 +765,23 @@
 - **Microsoft Consulting Case Studies 2026 | EPC Group** | consulting | online | students | deadline: n/a | https://www.epcgroup.net/enterprise-microsoft-consulting-case-studies-2026
 - **Kaching X EJCON '27 Case Competition - closes Wed 16 Dec** | consulting | online | students | deadline: n/a | https://brabble.ai/go/unstop-1839885?placement=detail_page
 - **PMx - Product Case Study Competition - closes Wed 16 Dec** | consulting | online | students | deadline: n/a | https://brabble.ai/go/unstop-1840049?placement=detail_page
-- **Strategy Storm 2027 - closes Thu 17 Dec** | consulting | online | n/a | deadline: n/a | https://brabble.ai/go/unstop-1835137?placement=detail_page
+- **Strategy Storm’s Case Competition - closes Thu 17 Dec** | consulting | online | n/a | deadline: n/a | https://brabble.ai/go/unstop-1835137?placement=detail_page
 - **Ka-Ching X EJ Con'27 Grand Case Competition - closes Thu 31 Dec** | consulting | online | students | deadline: n/a | https://brabble.ai/go/unstop-1836369?placement=detail_page
 - **Surrogate Entrepreneur National Case Challenge 2026 - closes Thu 31 Dec** | consulting | online | n/a | deadline: n/a | https://brabble.ai/go/unstop-1842573?placement=detail_page
 - **December Online (GHS) 2026 Â· Online Science, History & Geography Bees | IAC** | product | hybrid | students | deadline: n/a | https://registration.iacompetitions.com/customer-signin?next=%2Fregister%3Ft%3Ddecember-online-ghs-2026-h9ou
 - **Fall 2026 Canyon Challenge | December 04, 2026** | product | hybrid | students | deadline: n/a | https://www.eventcreate.com/e/fall-2026-canyon-challenge
 - **Product Conferences & Events 2026–2027 | Zevente** | product | online | n/a | deadline: n/a | https://zevente.com/worldwide/product
+- **Global Stock Market Challenge · December 2026 | The Wolves of Wall Street · FinLit · Learn with Leaders** | finance | hybrid | students | deadline: n/a | https://apply.learnwithleaders.com/apply/wolves-wall-street
+- **FundedNext Monthly Competition Dec 1âââ14, 2026: $8,000, Free Entry | Competition.Forex** | finance | online | n/a | deadline: n/a | https://competition.forex/competitions/fundednext-monthly-competition-2026-12/
+- **Navayuga International Business Case Study Competition 2026 | Merojob Event** | finance | hybrid | students | deadline: n/a | https://events.merojob.com/events/navayuga-international-business-case-study-competition-2026
+- **DDH26 Nordic - Drone Defense Hackathon Nordics** | finance | hybrid | n/a | deadline: n/a | https://dronedefensehackathon.se/
+- **Light x Lovable x Google Finance Hackathon | Hackathon Radar** | finance | hybrid | n/a | deadline: n/a | https://www.hackathonradar.com/database/hackathon/light-x-lovable-x-google-finance-hackathon-2026
+- **PnL World Championship 2027 Â· Crypto Jan 1âââDec 31, 2027: up to $500K, Entry $500 | Competition.Forex** | finance | online | n/a | deadline: n/a | https://competition.forex/competitions/pnl-world-world-championship-crypto-2027/
+- **Select tickets – Consulting Case Competition 2026: Competition Day (Talks and Networking) – Manchester Institute of Biotechnology** | consulting | unknown | students | deadline: n/a | https://www.tickettailor.com/events/northwestbiotechinitiative/2531666
+- **MMC-Challenge 8.0!** | consulting | in-person | students | deadline: n/a | https://234finance.com/mmc
+- **The Case Competitionï½2026 annual review** | consulting | unknown | students | deadline: n/a | https://casecompetition.org/annual-report-2026.html
+- **AirSight: UPPCB AI Case Challenge for Cleaner Air in Noida - closes Tue 8 Dec** | consulting | unknown | students | deadline: n/a | https://brabble.ai/go/unstop-1842702?placement=detail_page
+- **SCOPE - The Ultimate Operations Strategy Challenge - closes Sun 13 Dec** | consulting | unknown | n/a | deadline: n/a | https://brabble.ai/go/unstop-1837055?placement=detail_page
+- **General Case Study Competition - closes Wed 16 Dec** | consulting | online | students | deadline: n/a | https://brabble.ai/go/unstop-1842362?placement=detail_page
+- **Navikaran'26 - Ranniti: A National Level Case Study Competition - closes Sun 13 Dec** | consulting | online | students | deadline: n/a | https://brabble.ai/go/unstop-1844308?placement=detail_page
+- **Position or Pivot: The Marketing Case Competition - closes Tue 15 Dec** | consulting | online | students | deadline: n/a | https://brabble.ai/go/unstop-1840474?placement=detail_page
