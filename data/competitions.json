@@ -101,7 +101,7 @@
   "category": "finance",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "https://www.hackathonradar.com/discover/c/fintech/2026": {
   "title": "Upcoming Fintech Hackathons 2026 | Hackathon Radar",
@@ -114,7 +114,7 @@
   "category": "finance",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://www.hackathonradar.com/discover/c/fintech": {
   "title": "133 Fintech Hackathons | Hackathon Radar",
@@ -257,7 +257,7 @@
   "category": "finance",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://brabble.ai/go/unstop-1769336": {
   "title": "Quantico: The FinTech Risk Challenge - closes Mon 23 Nov",
@@ -283,7 +283,7 @@
   "category": "finance",
   "first_seen": "2026-10-15",
   "reminded": false,
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-12-11"
  },
  "https://whitebit.com/trading-competition/przk": {
   "title": "Trading PRZK Competition - WhiteBIT | All Forex Bonus",
@@ -1206,7 +1206,7 @@
   "category": "finance",
   "first_seen": "2026-10-20",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://client.mhmarkets.com/signup": {
   "title": "MH Markets - Leading Global Broker for Forex, Stocks & Commodities",
@@ -1635,7 +1635,7 @@
   "category": "product",
   "first_seen": "2026-10-23",
   "reminded": false,
-  "last_seen": "2026-11-02"
+  "last_seen": "2026-12-11"
  },
  "https://ascend26.com.au/sessions/ai-builders-breakfast": {
   "title": "Ascend 2026 \u2014 Sydney AI & Startup Festival | Google Cloud",
@@ -1858,110 +1858,6 @@
   "reminded": false,
   "last_seen": "2026-11-15"
  },
- "https://en.wikipedia.org/wiki/Registered_share": {
-  "title": "Stock - Wikipedia",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://en.wikipedia.org/wiki/Registered_share",
-  "page": "https://en.wikipedia.org/wiki/Stock",
-  "category": "finance",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
- "https://statisticsfundamentals.com/descriptive-statistics/qualitative-vs-quantitative": {
-  "title": "Qualitative vs Quantitative Data Explained: Key Differences (2026)",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://statisticsfundamentals.com/descriptive-statistics/qualitative-vs-quantitative/",
-  "page": "https://statisticsfundamentals.com/descriptive-statistics/qualitative-vs-quantitative/",
-  "category": "finance",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
- "https://en.wikipedia.org/wiki/Investment": {
-  "title": "Investment - Wikipedia",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://en.wikipedia.org/wiki/Investment",
-  "page": "https://en.wikipedia.org/wiki/Investment",
-  "category": "finance",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
- "https://en.wikipedia.org/wiki/Financial_technology": {
-  "title": "Financial technology - Wikipedia",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://en.wikipedia.org/wiki/Financial_technology",
-  "page": "https://en.wikipedia.org/wiki/Financial_technology",
-  "category": "finance",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
- "https://plaid.com/resources/fintech/what-is-fintech": {
-  "title": "What is fintech? 6 main types of fintech and how they work | Plaid",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://plaid.com/resources/fintech/what-is-fintech/",
-  "page": "https://plaid.com/resources/fintech/what-is-fintech/",
-  "category": "finance",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
- "https://www.investopedia.com/terms/f/fintech.asp": {
-  "title": "Understanding Fintech: Enhancing Financial Services and Everyday Life",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.investopedia.com/terms/f/fintech.asp",
-  "page": "https://www.investopedia.com/terms/f/fintech.asp",
-  "category": "finance",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
- "https://www.ibm.com/think/topics/fintech": {
-  "title": "What is Fintech? | IBM",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://www.ibm.com/think/topics/fintech",
-  "page": "https://www.ibm.com/think/topics/fintech",
-  "category": "finance",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
- "https://beltsys.com/en/blog/what-is-fintech": {
-  "title": "What is Fintech? Complete Guide to Financial Technology in 2026 | Beltsys Labs",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://beltsys.com/en/blog/what-is-fintech/",
-  "page": "https://beltsys.com/en/blog/what-is-fintech/",
-  "category": "finance",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
  "https://www.tradingview.com/trading": {
   "title": "Trade Your Way on TradingView with 100+ Trusted Brokers",
   "organizer": "",
@@ -2001,19 +1897,6 @@
   "reminded": false,
   "last_seen": "2026-11-20"
  },
- "https://en.m.wikipedia.org/wiki/Hedge_(finance)": {
-  "title": "Hedge (finance) - Wikipedia",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://en.m.wikipedia.org/wiki/Hedge_(finance)",
-  "page": "https://en.m.wikipedia.org/wiki/Hedge_(finance)",
-  "category": "finance",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
  "https://en.wikipedia.org/wiki/Risk_register": {
   "title": "Risk - Wikipedia",
   "organizer": "",
@@ -2026,19 +1909,6 @@
   "first_seen": "2026-10-26",
   "reminded": false,
   "last_seen": "2026-11-20"
- },
- "https://fintechnews.africa/44869/fintech-nigeria/nigerias-fintech-sector-surges-70-despite-challenges": {
-  "title": "Nigeria\u2019s Fintech Sector Surges 70% Despite Challenges - Fintech News Africa",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://fintechnews.africa/44869/fintech-nigeria/nigerias-fintech-sector-surges-70-despite-challenges/",
-  "page": "https://fintechnews.africa/44869/fintech-nigeria/nigerias-fintech-sector-surges-70-despite-challenges/",
-  "category": "finance",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
  },
  "https://web.archive.org/web/20220124050010/https://www.mumbaiuncensored.com/2022/01/15/the-crypto-effect-framework-challenges-the-way-forward": {
   "title": "The Crypto Effect : Framework, challenges & The way forward \u2013 Mumbaiuncensored",
@@ -2078,32 +1948,6 @@
   "first_seen": "2026-10-26",
   "reminded": false,
   "last_seen": "2026-11-21"
- },
- "https://consultingquest.com/insights/what-is-consulting-guide": {
-  "title": "What Is Consulting: A Comprehensive Guide To Value, Capabilities, And Best Practices",
-  "organizer": "",
-  "mode": "in-person",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://consultingquest.com/insights/what-is-consulting-guide/",
-  "page": "https://consultingquest.com/insights/what-is-consulting-guide/",
-  "category": "consulting",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
- "https://thethinksters.com/guide-to-consulting-work-careers-and-business-impact": {
-  "title": "What Is Consulting? Everything You Need to Know About Consulting Work and Careers | The Thinksters",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://thethinksters.com/guide-to-consulting-work-careers-and-business-impact/",
-  "page": "https://thethinksters.com/guide-to-consulting-work-careers-and-business-impact/",
-  "category": "consulting",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
  },
  "https://www.deloitte.com/us/en/services/consulting..html": {
   "title": "Our services | Deloitte US",
@@ -2157,19 +2001,6 @@
   "reminded": false,
   "last_seen": "2026-11-20"
  },
- "https://www.managementstudyguide.com/user-login": {
-  "title": "What is Strategy? Meaning, Definition, Key Features and Examples - Management Study Guide",
-  "organizer": "",
-  "mode": "in-person",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.managementstudyguide.com/user-login",
-  "page": "https://www.managementstudyguide.com/strategy-definition.htm",
-  "category": "consulting",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
  "https://www.strategyskills.com/what-is-strategy": {
   "title": "What is Strategy? | Strategic Thinking Institute",
   "organizer": "",
@@ -2221,45 +2052,6 @@
   "first_seen": "2026-10-26",
   "reminded": false,
   "last_seen": "2026-11-21"
- },
- "https://www.merriam-webster.com/dictionary/management": {
-  "title": "MANAGEMENT Definition & Meaning - Merriam-Webster",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.merriam-webster.com/dictionary/management",
-  "page": "https://www.merriam-webster.com/dictionary/management",
-  "category": "consulting",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
- "https://en.m.wikipedia.org/wiki/Master_of_Business_Administration": {
-  "title": "Master of Business Administration - Wikipedia",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://en.m.wikipedia.org/wiki/Master_of_Business_Administration",
-  "page": "https://en.m.wikipedia.org/wiki/Master_of_Business_Administration",
-  "category": "consulting",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
- },
- "https://www.mba.com/apply-and-get-ready": {
-  "title": "What is a Master Of Business Administration degree (MBA)?",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.mba.com/apply-and-get-ready?nav=header",
-  "page": "https://www.mba.com/explore-programs/choose-and-compare-programs/what-is-an-mba",
-  "category": "consulting",
-  "first_seen": "2026-10-26",
-  "reminded": false,
-  "last_seen": "2026-10-26"
  },
  "https://www.mbaschools.org/resources/what-is-an-mba": {
   "title": "What Is an MBA? Your Complete Guide to MBA Degrees (2026)",
@@ -3507,7 +3299,7 @@
   "category": "finance",
   "first_seen": "2026-11-01",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://www.hackathonradar.com/discover/month/november-2026": {
   "title": "Upcoming Hackathons in November 2026 | Hackathon Radar",
@@ -5028,7 +4820,7 @@
   "category": "finance",
   "first_seen": "2026-11-07",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://shattered.io/startup-challenges-accelerators-closing-november-2026": {
   "title": "5 Startup Challenges Close in November [2026]",
@@ -5536,19 +5328,6 @@
   "first_seen": "2026-11-14",
   "reminded": false,
   "last_seen": "2026-11-29"
- },
- "https://newsletter.opportunitydesk.org/subscription/3wghIkBD": {
-  "title": "Deadlines Approaching \u2013 Opportunity Desk",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": "2026-12-10",
-  "registration_url": "https://newsletter.opportunitydesk.org/subscription/3wghIkBD",
-  "page": "https://opportunitydesk.org/deadlines-approaching-2/",
-  "category": "finance",
-  "first_seen": "2026-11-14",
-  "reminded": true,
-  "last_seen": "2026-11-14"
  },
  "https://drew.edu/academic/office-of-the-registrar/transcripts-enrollment-verification": {
   "title": "Drew University Economics Students Compete in Federal Reserve's National College Fed Challenge - Drew University",
@@ -6725,13 +6504,13 @@
   "organizer": "",
   "mode": "online",
   "eligibility": "students",
-  "deadline": "2027-05-14",
+  "deadline": "2027-07-30",
   "registration_url": "https://www.e-architect.com/architecture-competitions",
   "page": "https://www.e-architect.com/architecture-competitions",
   "category": "product",
   "first_seen": "2026-11-19",
   "reminded": false,
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-12-11"
  },
  "https://codebattle.tech/code-battle-2026": {
   "title": "Code Battle: Student Hackathon in Dubai & the UAE | iCodejr",
@@ -7056,7 +6835,7 @@
   "category": "finance",
   "first_seen": "2026-11-23",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://quantchallenges.com/challenges/yale-undergraduate-trading-competition-2027-yutc-qc-2955": {
   "title": "Open quant challenges (2026\u20132027) | Quant Challenges",
@@ -7095,7 +6874,7 @@
   "category": "finance",
   "first_seen": "2026-11-23",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://reconscribe.com/iit-bombay-algo-trading-innovation-challenge-2026": {
   "title": "Algo Trading Innovation Challenge 2026 at IIT Bombay",
@@ -7160,7 +6939,7 @@
   "category": "finance",
   "first_seen": "2026-11-23",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://quantchallenges.com/guides/student-quant-competitions-recruiting-guide": {
   "title": "Best Quant Competitions for Students (2027) | Quant Challenges",
@@ -7173,7 +6952,7 @@
   "category": "finance",
   "first_seen": "2026-11-23",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://propfirmreviews.net/trading-competitions/primexbt-weekly-trading-contest-review": {
   "title": "PrimeXBT Weekly Trading Contest Review: Entry Fees",
@@ -7199,7 +6978,7 @@
   "category": "consulting",
   "first_seen": "2026-11-23",
   "reminded": false,
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "https://www.insiderone.in/go/event/c4259382-c35f-4b99-b827-ee19bce03b15": {
   "title": "Competitions in India: 362 open now (November 2026) \u00b7 insiderOne",
@@ -7316,7 +7095,7 @@
   "category": "product",
   "first_seen": "2026-11-23",
   "reminded": false,
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "https://www.eventbrite.com/e/entrepreneur-of-influence-challenge-tickets-2004484085860": {
   "title": "Entrepreneur of Influence Challenge Tickets, Wednesday, December 9-Thursday, December 10 \u00a0\u2022\u00a0 10 AM-12 PM | Eventbrite",
@@ -7732,7 +7511,7 @@
   "category": "finance",
   "first_seen": "2026-11-28",
   "reminded": true,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://archup.net/architecture-portfolio-challenge-2026": {
   "title": "Architecture Portfolio Challenge 2026",
@@ -7745,7 +7524,7 @@
   "category": "finance",
   "first_seen": "2026-11-28",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://jamao.in/e/one-who-codes-2026-a-portfolio-challenge": {
   "title": "One Who Codes 2026 - A Portfolio Challenge \u00b7 15 Nov \u00b7 India \u00b7 Jamao",
@@ -7774,7 +7553,7 @@
   "last_seen": "2026-11-28"
  },
  "https://devhunt.org/hackathons/fintech": {
-  "title": "Fintech Hackathons (December 2026): 11 Upcoming | DevHunt",
+  "title": "Fintech Hackathons (December 2026): 10 Upcoming | DevHunt",
   "organizer": "",
   "mode": "hybrid",
   "eligibility": "students",
@@ -7784,7 +7563,7 @@
   "category": "finance",
   "first_seen": "2026-11-28",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://web3voyager.com/event/ggc-gmgn-global-championship---london-finals": {
   "title": "GGC: GMGN Global Championship - London Finals",
@@ -7992,7 +7771,7 @@
   "category": "product",
   "first_seen": "2026-11-28",
   "reminded": false,
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "https://www.eventbrite.dk/e/global-final-2026-tickets-1989842105302": {
   "title": "GLOBAL FINAL 2026 Tickets, Thursday, November 26 \u00a0\u2022\u00a0 3:30 PM - 8 PM | Eventbrite",
@@ -8486,7 +8265,7 @@
   "category": "product",
   "first_seen": "2026-12-01",
   "reminded": false,
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "https://matchtocollege.com/mba-articles/cat-2026-mba-college-application-deadlines-closing-december": {
   "title": "MBA Application Deadlines After CAT 2026 (Dec 2026)",
@@ -8694,20 +8473,20 @@
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://quantpedia.com/quantpedia-awards-2027": {
-  "title": "Quantpedia Awards 2027 (Competition, deadline December 31, 2026) \u00b7 Opportunity Universe",
+  "title": "Quantpedia Awards 2027 ($25K Pool) | Quant Challenges",
   "organizer": "",
   "mode": "online",
   "eligibility": "students",
-  "deadline": "2026-12-31",
+  "deadline": "2027-02-26",
   "registration_url": "https://quantpedia.com/quantpedia-awards-2027/",
-  "page": "https://opportunity-universe.com/en/opportunity/37708-quantpedia-awards-2027",
+  "page": "https://quantchallenges.com/challenges/quantpedia-awards-2027-qc-2959",
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-11"
  },
  "https://iieciitgn.com/gfc": {
   "title": "GIFT FutureLab Grand Challenge 2026\u00e2\u0080\u009327 | IIT Gandhinagar & GIFT City",
@@ -8720,7 +8499,7 @@
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://studentcompetitions.com/competitions/world-investment-competition-2026": {
   "title": "World Investment Competition 2026 | StudentCompetitions.com",
@@ -8733,7 +8512,7 @@
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://www.kenan-flagler.unc.edu/investment-management/alpha-challenge": {
   "title": "Alpha Challenge | UNC Kenan-Flagler Business School",
@@ -8746,7 +8525,7 @@
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "https://quantchallenges.com/challenges/the-predictions-cup-qc-2996": {
   "title": "Duke FinTech Trading Competition | Quant Challenges",
@@ -8801,7 +8580,7 @@
   "last_seen": "2026-12-09"
  },
  "https://devhunt.org/hackathons/online": {
-  "title": "Online Hackathons (December 2026): 16 Upcoming | DevHunt",
+  "title": "Online Hackathons (December 2026): 14 Upcoming | DevHunt",
   "organizer": "",
   "mode": "hybrid",
   "eligibility": "students",
@@ -8811,7 +8590,7 @@
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://competition.forex/best/upcoming-trading-competitions": {
   "title": "Upcoming Trading Competitions and Contest Calendar \u00c2\u00b7 December 2026",
@@ -8902,7 +8681,7 @@
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://brabble.ai/go/unstop-1828018": {
   "title": "Global Equity Investing Competition Season 5 - closes Mon 4 Jan 2027",
@@ -8922,13 +8701,13 @@
   "organizer": "",
   "mode": "online",
   "eligibility": "students",
-  "deadline": "2026-12-18",
+  "deadline": "2027-01-06",
   "registration_url": "https://www.meetpaperclip.com/guides/freshman-sophomore-finance-programs/llr-partners-llr-private-equity-case-competition",
   "page": "https://www.meetpaperclip.com/guides/freshman-sophomore-finance-programs/llr-partners-llr-private-equity-case-competition",
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://quantchallenges.com/challenges/global-economics-purchasing-managers-indices-challenge-qc-2965": {
   "title": "GJO Global PMI Economics Challenge | Quant Challenges",
@@ -8954,7 +8733,7 @@
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-11"
  },
  "https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310": {
   "title": "BOTFOLIO: The Game Theory X Finance Competition",
@@ -8967,7 +8746,7 @@
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-11"
  },
  "https://unstop.com/hackathons/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-then-trade-it-live-revat-crypto-fund-1820715": {
   "title": "Tauras by Revat: Crypto Trading Hackathon | Prove Your\u2026",
@@ -8980,7 +8759,7 @@
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-11"
  },
  "https://lu.ma/startup-kmig": {
   "title": "AI Builders Hackathon \u2014 Dates & Prizes | Hackathon Radar",
@@ -9019,7 +8798,7 @@
   "category": "finance",
   "first_seen": "2026-12-04",
   "reminded": false,
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-11"
  },
  "https://www.bain.com/careers/work-with-us/internships-programs/skillbridge": {
   "title": "Consulting Application Deadlines 2026 - Management Consulted",
@@ -9253,7 +9032,7 @@
   "category": "product",
   "first_seen": "2026-12-06",
   "reminded": false,
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-11"
  },
  "https://www.eventcreate.com/e/fall-2026-canyon-challenge": {
   "title": "Fall 2026 Canyon Challenge | December 04, 2026",
@@ -9292,7 +9071,7 @@
   "category": "finance",
   "first_seen": "2026-12-07",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://competition.forex/competitions/fundednext-monthly-competition-2026-12": {
   "title": "FundedNext Monthly Competition Dec 1\u00e2\u0080\u0089\u00e2\u0080\u0093\u00e2\u0080\u008914, 2026: $8,000, Free Entry | Competition.Forex",
@@ -9305,7 +9084,7 @@
   "category": "finance",
   "first_seen": "2026-12-07",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://identity.ati.org": {
   "title": "FY26 Fall Opportunity - SBIR/STTR Application Hub",
@@ -9325,13 +9104,13 @@
   "organizer": "",
   "mode": "hybrid",
   "eligibility": "students",
-  "deadline": "2026-12-10",
+  "deadline": "2026-12-13",
   "registration_url": "https://www.devsafar.app/hackathons/december-2026",
   "page": "https://www.devsafar.app/hackathons/december-2026",
   "category": "finance",
   "first_seen": "2026-12-07",
   "reminded": true,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://studentcompetitions.com/magazine/how-to-create-an-internship-program": {
   "title": "Student competitions worth entering in December 2026 | StudentCompetitions.com",
@@ -9357,7 +9136,7 @@
   "category": "finance",
   "first_seen": "2026-12-07",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://giveowl.com/c/za": {
   "title": "South Africa Competitions & Giveaways \u2013 Dec 2026 | GiveOwl",
@@ -9414,7 +9193,7 @@
  "https://dronedefensehackathon.se": {
   "title": "DDH26 Nordic - Drone Defense Hackathon Nordics",
   "organizer": "",
-  "mode": "hybrid",
+  "mode": "online",
   "eligibility": "",
   "deadline": null,
   "registration_url": "https://dronedefensehackathon.se/",
@@ -9422,7 +9201,7 @@
   "category": "finance",
   "first_seen": "2026-12-07",
   "reminded": false,
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-11"
  },
  "https://www.hackathonradar.com/database/hackathon/light-x-lovable-x-google-finance-hackathon-2026": {
   "title": "Light x Lovable x Google Finance Hackathon | Hackathon Radar",
@@ -9448,7 +9227,7 @@
   "category": "finance",
   "first_seen": "2026-12-07",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://ipfest2027.com/competitions/business-case": {
   "title": "Business Case Competition \u2014 IPFEST 2027",
@@ -9578,7 +9357,7 @@
   "category": "finance",
   "first_seen": "2026-12-08",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://quantchallenges.com/challenges/gsa-capital-spark-2026-digital-competition-qc-3008": {
   "title": "GSA Capital SPARK 2026 Competition | Quant Challenges",
@@ -9617,7 +9396,7 @@
   "category": "finance",
   "first_seen": "2026-12-08",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://comparebrokers.co/visit/icmarkets": {
   "title": "Algorithmic Trading in the UK 2026  - Comparebrokers.co",
@@ -9643,7 +9422,7 @@
   "category": "finance",
   "first_seen": "2026-12-09",
   "reminded": false,
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "https://events.merojob.com/events/bootcamp-shrinkhala-2": {
   "title": "Navayuga International Business Case Study Competition 2026 | Merojob Event",
@@ -9656,7 +9435,7 @@
   "category": "finance",
   "first_seen": "2026-12-09",
   "reminded": false,
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "https://www.tradingview.com/the-leap/cme-group-november-2026": {
   "title": "The Leap sponsored by CME Group \u2014 November, 2026 \u2014 TradingView",
@@ -9891,5 +9670,265 @@
   "first_seen": "2026-12-10",
   "reminded": false,
   "last_seen": "2026-12-10"
+ },
+ "https://www.opportunitiesforafricans.com/the-africaeu-space-partnership-programme-aespp-business-innovation-programme": {
+  "title": "Call for Applications| Opportunities For Africans",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-04-04",
+  "registration_url": "https://www.opportunitiesforafricans.com/the-africaeu-space-partnership-programme-aespp-business-innovation-programme/",
+  "page": "https://www.opportunitiesforafricans.com/category/call-for-applications/",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://www.surveypractice.org/article/2865-applying-a-project-management-approach-to-survey-research-projects-that-use-qualitative-methods": {
+  "title": "Project management - Wikipedia",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": null,
+  "registration_url": "https://www.surveypractice.org/article/2865-applying-a-project-management-approach-to-survey-research-projects-that-use-qualitative-methods",
+  "page": "https://en.wikipedia.org/wiki/Project_management",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://forms.gle/uUCkPXqHg9Caseb46": {
+  "title": "Competitions | Jefferson Investment Club",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-02-23",
+  "registration_url": "https://forms.gle/uUCkPXqHg9Caseb46",
+  "page": "https://tjhsstinvestmentclub.com/html/competitions.html",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://www.bain.com/careers/find-a-role/position": {
+  "title": "Consulting Application Deadlines 2026 - Management Consulted",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-01-14",
+  "registration_url": "https://www.bain.com/careers/find-a-role/position/?jobid=10397&utm_medium=advocacy-social&utm_source=elevate&utm_campaign=sa-naind26-27acw2-2026-12-rcrt_ap-amer-ascc&utm_content=elevate_10397&utm_medium=social_advocacy&utm_source=LinkedIn-dysi&utm_content=96236690-2c2f-4710-9159-6e7c1dcfaf28&utm_term=137655",
+  "page": "https://managementconsulted.com/consulting-application-deadlines/",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://www.insiderone.in/go/event/9bd35a8a-60df-4db3-a96b-eaffd178ecd6": {
+  "title": "Online competitions in India: 124 open now (December 2026)",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": null,
+  "registration_url": "https://www.insiderone.in/go/event/9bd35a8a-60df-4db3-a96b-eaffd178ecd6?s=competitions-online",
+  "page": "https://www.insiderone.in/competitions/online",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://job-boards.greenhouse.io/gsacapital/jobs/8870873002": {
+  "title": "GSA Capital SPARK 2026 Competition | Quant Challenges",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-01-24",
+  "registration_url": "https://job-boards.greenhouse.io/gsacapital/jobs/8870873002",
+  "page": "https://quantchallenges.com/challenges/gsa-capital-spark-2026-digital-competition-qc-3008",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://www.metaculus.com/tournament/market-pulse-26q4": {
+  "title": "Metaculus Market Pulse 26Q4 ($7.5K) | Quant Challenges",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-06-01",
+  "registration_url": "https://www.metaculus.com/tournament/market-pulse-26q4/",
+  "page": "https://quantchallenges.com/challenges/metaculus-market-pulse-challenge-26q4-qc-2961",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867": {
+  "title": "UNIVION Chronos De Novo Quant Track | Quant Challenges",
+  "organizer": "",
+  "mode": "hybrid",
+  "eligibility": "students",
+  "deadline": "2027-01-18",
+  "registration_url": "https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867",
+  "page": "https://quantchallenges.com/challenges/univion-chronos-de-novo-quant-finance-track-qc-2989",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://unstop.com/competitions/quantathon-iit-madras-1755816": {
+  "title": "Quantathon '26 (IIT Madras \u00d7 MSE) | Quant Challenges",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-02-26",
+  "registration_url": "https://unstop.com/competitions/quantathon-iit-madras-1755816",
+  "page": "https://quantchallenges.com/challenges/quantathon-26-iit-madras-mse-qc-3002",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://memlabs.dev/competitions": {
+  "title": "MemLabs Trading Competition #1 (2026) | Quant Challenges",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-02-26",
+  "registration_url": "https://memlabs.dev/competitions",
+  "page": "https://quantchallenges.com/challenges/memlabs-trading-competition-1-qc-3013",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://topquant.athenai.institute/en/inscripcion": {
+  "title": "Top Quant Arena 2026\u20132027 (AthenAI) | Quant Challenges",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2028-01-15",
+  "registration_url": "https://topquant.athenai.institute/en/inscripcion",
+  "page": "https://quantchallenges.com/challenges/top-quant-arena-2026-2027-qc-2998",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://www.set.trade": {
+  "title": "SET Crypto Trading Competition | Quant Challenges",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-01-31",
+  "registration_url": "https://www.set.trade/",
+  "page": "https://quantchallenges.com/challenges/set-crypto-trading-competition-qc-2980",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://predictionsterminal.net": {
+  "title": "The Predictions Cup ($21K USDC) | Quant Challenges",
+  "organizer": "",
+  "mode": "hybrid",
+  "eligibility": "students",
+  "deadline": "2027-01-31",
+  "registration_url": "https://predictionsterminal.net/",
+  "page": "https://quantchallenges.com/challenges/the-predictions-cup-qc-2996",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://fsc.stevens.edu/hftc": {
+  "title": "Stevens HFT Competition 2027 | Quant Challenges",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-02-15",
+  "registration_url": "https://fsc.stevens.edu/hftc/",
+  "page": "https://quantchallenges.com/challenges/2027-stevens-high-frequency-trading-competition-qc-2951",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://retrotrading.app/docs": {
+  "title": "The Retro Open 2027 (Retro \u00d7 Susquehanna) | Quant Challenges",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-03-01",
+  "registration_url": "https://retrotrading.app/docs",
+  "page": "https://quantchallenges.com/challenges/the-retro-open-season-1-qc-2999",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://tinytapeout.com/competitions/jane-street-tt-protocol-emulator": {
+  "title": "Jane Street Protocol Emulator ASIC Contest | Quant Challenges",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-02-15",
+  "registration_url": "https://tinytapeout.com/competitions/jane-street-tt-protocol-emulator/",
+  "page": "https://quantchallenges.com/challenges/jane-street-protocol-emulator-asic-competition-qc-2977",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://financefeeds.com/atfx-world-trading-cup-global-champion": {
+  "title": "ATFX World Trading Cup Crowns Its Global Champion",
+  "organizer": "",
+  "mode": "hybrid",
+  "eligibility": "",
+  "deadline": null,
+  "registration_url": "https://financefeeds.com/atfx-world-trading-cup-global-champion/",
+  "page": "https://financefeeds.com/atfx-world-trading-cup-global-champion/",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://www.hackathonradar.com/database/hackathon/aevum-builder-challenge-1-2026": {
+  "title": "Aevum Builder Challenge #1 \u2014 Dates & Prizes",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "",
+  "deadline": null,
+  "registration_url": "https://www.hackathonradar.com/database/hackathon/aevum-builder-challenge-1-2026",
+  "page": "https://www.hackathonradar.com/database/hackathon/aevum-builder-challenge-1-2026",
+  "category": "finance",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://www.insiderone.in/go/event/525555a0-eeba-4d11-9379-94cfa9597bbc": {
+  "title": "Online competitions in India: 124 open now (December 2026)",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": null,
+  "registration_url": "https://www.insiderone.in/go/event/525555a0-eeba-4d11-9379-94cfa9597bbc?s=competitions-online",
+  "page": "https://www.insiderone.in/competitions/online",
+  "category": "product",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
+ },
+ "https://studentcompetitions.com/competitions/global-innovation-challenge-1": {
+  "title": "Global Innovation Challenge | StudentCompetitions.com",
+  "organizer": "",
+  "mode": "online",
+  "eligibility": "students",
+  "deadline": "2027-03-15",
+  "registration_url": "https://studentcompetitions.com/competitions/global-innovation-challenge-1",
+  "page": "https://studentcompetitions.com/competitions/global-innovation-challenge-1",
+  "category": "product",
+  "first_seen": "2026-12-11",
+  "reminded": false,
+  "last_seen": "2026-12-11"
  }
 }
