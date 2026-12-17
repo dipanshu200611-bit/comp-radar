@@ -246,19 +246,6 @@
   "reminded": false,
   "last_seen": "2026-11-02"
  },
- "https://www.showpass.com/nscc-2026-competition-registration": {
-  "title": "NSCC 2026 Competition Registration - 1161 West Georgia Street - Vancouver - Oct 4, 2026 \u00b7 Showpass",
-  "organizer": "",
-  "mode": "in-person",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.showpass.com/nscc-2026-competition-registration/",
-  "page": "https://www.showpass.com/nscc-2026-competition-registration/",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
  "https://brabble.ai/case-competitions/online": {
   "title": "Online case competitions you can join from anywhere",
   "organizer": "",
@@ -284,19 +271,6 @@
   "first_seen": "2026-10-15",
   "reminded": false,
   "last_seen": "2026-12-03"
- },
- "https://managementconsulted.com/case-competition": {
-  "title": "Case Competitions for College Students | Management Consulted",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://managementconsulted.com/case-competition/",
-  "page": "https://managementconsulted.com/case-competition/",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-11-01"
  },
  "https://www.thecasecentre.org/caseLearning/competitions": {
   "title": "Hackathons & Case Competitions 2026 | Brabble.ai",
@@ -558,19 +532,6 @@
   "reminded": false,
   "last_seen": "2026-11-30"
  },
- "https://questromworld.bu.edu/questromsustainabilitycasecompetition/home": {
-  "title": "Home 2026 \u2013 Questrom 50k Sustainability Case Competition",
-  "organizer": "",
-  "mode": "in-person",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://questromworld.bu.edu/questromsustainabilitycasecompetition/home/",
-  "page": "https://questromworld.bu.edu/questromsustainabilitycasecompetition/home-2026/",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
  "https://forms.cloud.microsoft/pages/responsepage.aspx": {
   "title": "Career Immersion & Leadership Institute - 2026 Regional Business Case Competition",
   "organizer": "",
@@ -596,58 +557,6 @@
   "first_seen": "2026-10-15",
   "reminded": false,
   "last_seen": "2026-12-15"
- },
- "https://goizueta.emory.edu/faculty/business-society/programs/john-lewis-case-competition": {
-  "title": "Best Business School | Emory University Goizueta Business School",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://goizueta.emory.edu/faculty/business-society/programs/john-lewis-case-competition",
-  "page": "https://goizueta.emory.edu/faculty/business-society/programs/john-lewis-case-competition",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://www.flsouthern.edu/landing-pages/apply/index.html": {
-  "title": "MBA Case Competition",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.flsouthern.edu/landing-pages/apply/index.html",
-  "page": "https://www.flsouthern.edu/campus-life/events-center/mba-case-competition",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://www.thecasecompetition.org": {
-  "title": "Global Case Competition at Harvard",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.thecasecompetition.org/",
-  "page": "https://www.thecasecompetition.org/",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://www.lmu.edu/apply": {
-  "title": "International Business Ethics and Sustainability Case Competition - Loyola Marymount University",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.lmu.edu/apply/",
-  "page": "https://cba.lmu.edu/centers/ibes/eventsprograms/ibescc/",
-  "category": "consulting",
-  "first_seen": "2026-10-15",
-  "reminded": false,
-  "last_seen": "2026-11-01"
  },
  "https://managementconsulted.com/event/closing-the-loop-graduate-case-competition-world-cup-finals-presented-by-adobe": {
   "title": "Closing the Loop \u2013 Graduate Case Competition World Cup Finals, Presented by Adobe | Management Consulted",
@@ -778,19 +687,6 @@
   "first_seen": "2026-10-17",
   "reminded": false,
   "last_seen": "2026-12-15"
- },
- "https://ciber.gsu.edu/ib-case-competition": {
-  "title": "IB Case Competition - Georgia State Center for International Business Education & Research",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://ciber.gsu.edu/ib-case-competition/",
-  "page": "https://ciber.gsu.edu/ib-case-competition/",
-  "category": "consulting",
-  "first_seen": "2026-10-17",
-  "reminded": false,
-  "last_seen": "2026-11-01"
  },
  "https://www.lottos.com.au/competitions/purch_form.php": {
   "title": "Competitions Australia Online",
@@ -1039,19 +935,6 @@
   "reminded": false,
   "last_seen": "2026-11-20"
  },
- "https://www.globalresearchfellowship.com/blog/wharton-investment-competition-guide": {
-  "title": "Wharton Global High School Investment Competition: A Student's Guide | GRF",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.globalresearchfellowship.com/blog/wharton-investment-competition-guide",
-  "page": "https://www.globalresearchfellowship.com/blog/wharton-investment-competition-guide",
-  "category": "finance",
-  "first_seen": "2026-10-20",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
  "https://www.tbsnews.net/economy/corporates/texspire-wins-isus-cascade-2026-business-case-competition-1575611": {
   "title": "TexSpire wins ISU\u2019s \u2018Cascade 2026\u2019 business case competition | The Business Standard",
   "organizer": "",
@@ -1117,32 +1000,6 @@
   "reminded": false,
   "last_seen": "2026-11-20"
  },
- "https://brabble.ai/go/unstop-1767431": {
-  "title": "Finance Traitors - Finance & Strategy Competition - closes Sun 1 Nov",
-  "organizer": "",
-  "mode": "in-person",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://brabble.ai/go/unstop-1767431?placement=detail_page",
-  "page": "https://brabble.ai/s/unstop-1767431",
-  "category": "consulting",
-  "first_seen": "2026-10-20",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://www.eventbrite.com/e/energy-in-emerging-markets-case-competition-final-round-tickets-2003466453093": {
-  "title": "Case Competition | Energy Week at Duke University",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.eventbrite.com/e/energy-in-emerging-markets-case-competition-final-round-tickets-2003466453093?aff=oddtdtcreator",
-  "page": "https://energyweekatduke.org/case-competition/",
-  "category": "consulting",
-  "first_seen": "2026-10-20",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
  "https://studentsunionucl.org/whats-on/clubs-societies/global-market-making-games": {
   "title": "The Global Market Making Games | Students Union UCL",
   "organizer": "",
@@ -1195,32 +1052,6 @@
   "reminded": false,
   "last_seen": "2026-11-18"
  },
- "https://www.uwc.ac.za/news-and-announcements/news/apply-now": {
-  "title": "UWC Students Collect Top Spots In 2026 Johannesburg Stoc... | UWC",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.uwc.ac.za/news-and-announcements/news/apply-now",
-  "page": "https://www.uwc.ac.za/news-and-announcements/news/uwc-students-collect-top-spots-in-2026-johannesburg-stock-exchange-university-investment-challenge",
-  "category": "finance",
-  "first_seen": "2026-10-23",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://happeningnext.com/event/2026-taylor-fry-x-asoc-case-competition-eid3a0e63lc9o": {
-  "title": "2026 Taylor Fry x ASOC Case Competition at 45 Clarence Street, Sydney on 12th October, 2026",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://happeningnext.com/event/2026-taylor-fry-x-asoc-case-competition-eid3a0e63lc9o",
-  "page": "https://happeningnext.com/event/2026-taylor-fry-x-asoc-case-competition-eid3a0e63lc9o",
-  "category": "consulting",
-  "first_seen": "2026-10-23",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
  "https://opportunity-universe.com/en/country/sg/competition": {
   "title": "Competitions for Students from Singapore 2026/2027 \u00b7 Opportunity Universe",
   "organizer": "",
@@ -1246,19 +1077,6 @@
   "first_seen": "2026-10-23",
   "reminded": false,
   "last_seen": "2026-11-03"
- },
- "https://www.crowe.com/careers/students/case-competition": {
-  "title": "Crowe National Case Competition | Crowe",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.crowe.com/careers/students/case-competition",
-  "page": "https://www.crowe.com/careers/students/case-competition",
-  "category": "consulting",
-  "first_seen": "2026-10-23",
-  "reminded": false,
-  "last_seen": "2026-11-01"
  },
  "https://agent.tinyfish.ai/sign-up": {
   "title": "12 Design Competitions for Students (2026) | TinyFish Blog",
@@ -1324,19 +1142,6 @@
   "first_seen": "2026-10-25",
   "reminded": false,
   "last_seen": "2026-11-06"
- },
- "https://forms.cloud.microsoft/r/SkJduc4JUW": {
-  "title": "Engineering Business Futures Program - Institute for Studies in Transdisciplinary Engineering Education & Practice (ISTEP)",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://forms.cloud.microsoft/r/SkJduc4JUW",
-  "page": "https://istep.utoronto.ca/undergraduate/ugrad-co-curricular/engineering-business-futures-program/",
-  "category": "consulting",
-  "first_seen": "2026-10-25",
-  "reminded": false,
-  "last_seen": "2026-11-01"
  },
  "https://brabble.ai/upcoming/case-competitions/november-2026": {
   "title": "Upcoming case competitions in November 2026",
@@ -1767,19 +1572,6 @@
   "reminded": false,
   "last_seen": "2026-11-19"
  },
- "https://www.bi.no/en/about-bi/events/2026/october/bi-national-case-competition-2026": {
-  "title": "BI National Case Competition 2026  | BI",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.bi.no/en/about-bi/events/2026/october/bi-national-case-competition-2026/",
-  "page": "https://www.bi.no/en/about-bi/events/2026/october/bi-national-case-competition-2026/",
-  "category": "consulting",
-  "first_seen": "2026-10-27",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
  "https://brabble.ai/go/unstop-1776296": {
   "title": "The Crown Effect: Case Competition - closes Thu 5 Nov",
   "organizer": "",
@@ -1896,19 +1688,6 @@
   "first_seen": "2026-10-29",
   "reminded": false,
   "last_seen": "2026-11-06"
- },
- "https://sg.kedask.com/html": {
-  "title": "ASK Singapore 2026",
-  "organizer": "",
-  "mode": "in-person",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://sg.kedask.com/html/",
-  "page": "https://sg.kedask.com/html/",
-  "category": "consulting",
-  "first_seen": "2026-10-29",
-  "reminded": false,
-  "last_seen": "2026-11-01"
  },
  "https://brabble.ai/go/unstop-1782916": {
   "title": "Eco-Lution: Your Ticket to The World of Management (GIM)-International Case Competition for UG Students - closes Mon 2 Nov",
@@ -2065,19 +1844,6 @@
   "first_seen": "2026-10-30",
   "reminded": false,
   "last_seen": "2026-11-02"
- },
- "https://careerservices.pvamu.edu/sign-up-to-give-testimonies": {
-  "title": "Fall 2026 Crowe National Case Competition \u2013 Department for Careers and Professional Development",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://careerservices.pvamu.edu/sign-up-to-give-testimonies/",
-  "page": "https://careerservices.pvamu.edu/events/2026/10/26/fall-2026-crowe-national-case-competition/",
-  "category": "product",
-  "first_seen": "2026-10-30",
-  "reminded": false,
-  "last_seen": "2026-11-01"
  },
  "https://industrial-transformation.com/2027-pre-registration": {
   "title": "Programme \u2013 Industrial Transformation Asia Pacific",
@@ -2248,19 +2014,6 @@
   "reminded": false,
   "last_seen": "2026-11-19"
  },
- "https://devcuration.com/articles/founders-bay-virtual-investor-pitch-session-2026-11-02": {
-  "title": "Founders Bay\u2019s Virtual Pitch Session Brings Three Investors Into the Room | DevCuration",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://devcuration.com/articles/founders-bay-virtual-investor-pitch-session-2026-11-02",
-  "page": "https://devcuration.com/articles/founders-bay-virtual-investor-pitch-session-2026-11-02",
-  "category": "finance",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
  "https://indiablockchainweek.com/trading-championship": {
   "title": "IBW Trading Championship 2026 \u2014 The World's Best Traders Converge in India",
   "organizer": "",
@@ -2274,19 +2027,6 @@
   "reminded": false,
   "last_seen": "2026-11-19"
  },
- "https://remoteworkstack.net/online-jobs-in-manila-opportunities-and-how-to-apply": {
-  "title": "Singapore FinTech Festival 2026",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://remoteworkstack.net/online-jobs-in-manila-opportunities-and-how-to-apply/",
-  "page": "https://remoteworkstack.net/singapore-fintech-festival-2026-the-payments-ai-and-financial-technology-trends-to-watch/",
-  "category": "finance",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
  "https://thetradingfestival.com/mexico2026/register": {
   "title": "The Trading Festival Mexico 2026 Is Just Three Weeks Away",
   "organizer": "",
@@ -2299,45 +2039,6 @@
   "first_seen": "2026-11-01",
   "reminded": false,
   "last_seen": "2026-11-17"
- },
- "https://todaynews.co.uk/2026/10/24/leading-stock-market-apps-uk-investors-2026": {
-  "title": "Leading Stock Market Apps for UK Investors (2026 Comparison)",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://todaynews.co.uk/2026/10/24/leading-stock-market-apps-uk-investors-2026/",
-  "page": "https://todaynews.co.uk/2026/10/24/leading-stock-market-apps-uk-investors-2026/",
-  "category": "finance",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://financeillustrated.com/best-stock-market-simulators": {
-  "title": "Best Stock Market Simulators 2026: 10 Compared Side by Side",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://financeillustrated.com/best-stock-market-simulators/",
-  "page": "https://financeillustrated.com/best-stock-market-simulators/",
-  "category": "finance",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://tg.me/nbscareers/3488": {
-  "title": "The Fullerton/SGX Value-Up Singapore Equities Challenge is back for\u2026 \u2014 NBS Academy for Career Excellence (ACE) \u2014 TG.ME",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://tg.me/nbscareers/3488",
-  "page": "https://tg.me/nbscareers/3416",
-  "category": "finance",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
  },
  "https://www.citizen.co.za/rekord/news-headlines/advertorial/2026/10/30/young-investors-put-their-skills-to-the-test-in-the-jse-investment-challenge": {
   "title": "Young investors put their skills to the test in the JSE Investment Challenge | Rekord",
@@ -2365,19 +2066,6 @@
   "reminded": false,
   "last_seen": "2026-11-02"
  },
- "https://www.csis.org/programs/latest-analysis-war-iran": {
-  "title": "Latest Analysis: War with Iran | CSIS",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://www.csis.org/programs/latest-analysis-war-iran",
-  "page": "https://www.csis.org/programs/latest-analysis-war-iran",
-  "category": "consulting",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
  "https://www.mslbusinessschool.com/intervention": {
   "title": "ICAG SCS November 2026 Pre-Seen: Rana Motors Analysis | MSL \u2014 MSL Business School",
   "organizer": "",
@@ -2391,58 +2079,6 @@
   "reminded": false,
   "last_seen": "2026-11-08"
  },
- "https://case.hks.harvard.edu/topics/management": {
-  "title": "Management Cases - HKS Case Program",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://case.hks.harvard.edu/topics/management/",
-  "page": "https://case.hks.harvard.edu/topics/management/",
-  "category": "consulting",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://www.mca.org.uk/events/category/mca-events": {
-  "title": "MCA Events - MCA",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://www.mca.org.uk/events/category/mca-events",
-  "page": "https://www.mca.org.uk/events/category/mca-events",
-  "category": "consulting",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://www.squeaker.net/de/event": {
-  "title": "Karriere-Events f\u00fcr Consulting & Beratung | SQUEAKER",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://www.squeaker.net/de/event",
-  "page": "https://www.squeaker.net/de/event",
-  "category": "consulting",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://enroll.cgma.org": {
-  "title": "FLP, the Finance Leadership Podcast: FLP 213. OCS November 2026 - Tendra Tents Deep dive",
-  "organizer": "",
-  "mode": "online",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://enroll.cgma.org/",
-  "page": "https://beyonddisruption.libsyn.com/flp-213-ocs-november-2026-tendra-tents-deep-dive",
-  "category": "consulting",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
  "https://brabble.ai/go/unstop-1774919": {
   "title": "DataZoids 5.0 - A Pan India Analytics Case Study Challenge - closes Sun 8 Nov",
   "organizer": "",
@@ -2455,45 +2091,6 @@
   "first_seen": "2026-11-01",
   "reminded": false,
   "last_seen": "2026-11-08"
- },
- "https://mbacasecomp.com": {
-  "title": "John Molson MBA International Case Competition | John Molson | John Molson School of Business, Rue Guy, Montreal, QC, Canada",
-  "organizer": "",
-  "mode": "unknown",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://mbacasecomp.com/",
-  "page": "https://mbacasecomp.com/",
-  "category": "consulting",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://jbsatoday.com/events/month": {
-  "title": "Events for November 2026 \u2013 Joint Base San Antonio | JBSA Today",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "",
-  "deadline": null,
-  "registration_url": "https://jbsatoday.com/events/month/",
-  "page": "https://jbsatoday.com/events/month/",
-  "category": "product",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
- },
- "https://san-antonio.events/november": {
-  "title": "San Antonio Events in November 2026 | Event Calendar",
-  "organizer": "",
-  "mode": "in-person",
-  "eligibility": "students",
-  "deadline": null,
-  "registration_url": "https://san-antonio.events/november/",
-  "page": "https://san-antonio.events/november/",
-  "category": "product",
-  "first_seen": "2026-11-01",
-  "reminded": false,
-  "last_seen": "2026-11-01"
  },
  "https://productevents.co/past/2026": {
   "title": "Product management conferences and meetups in 2026 \u00b7 Product Events",
@@ -7903,19 +7500,6 @@
   "reminded": false,
   "last_seen": "2026-12-16"
  },
- "https://identity.ati.org": {
-  "title": "FY26 Fall Opportunity - SBIR/STTR Application Hub",
-  "organizer": "",
-  "mode": "hybrid",
-  "eligibility": "",
-  "deadline": "2026-12-16",
-  "registration_url": "https://identity.ati.org",
-  "page": "https://sbir-sttr.connectwerx.org/portfolio-items/fy26-fall-opportunity/",
-  "category": "finance",
-  "first_seen": "2026-12-07",
-  "reminded": true,
-  "last_seen": "2026-12-14"
- },
  "https://studentcompetitions.com/magazine/how-to-create-an-internship-program": {
   "title": "Student competitions worth entering in December 2026 | StudentCompetitions.com",
   "organizer": "",
@@ -9031,7 +8615,7 @@
   "page": "https://www.meetpaperclip.com/guides/freshman-sophomore-finance-programs/jefferies-class-of-2029-u-s-stock-pitch-competition",
   "category": "finance",
   "first_seen": "2026-12-14",
-  "reminded": false,
+  "reminded": true,
   "last_seen": "2026-12-16"
  },
  "https://aibuilderschallenge-na-platform.bemyapp.com": {
